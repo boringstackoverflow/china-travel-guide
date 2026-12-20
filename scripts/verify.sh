@@ -17,6 +17,7 @@ required = [
     "visas.html",
     "payments.html",
     "checklist.html",
+    "credits.html",
     "css/styles.css",
     "docs/monetization.md",
     "README.md",
@@ -30,6 +31,11 @@ if (root / ".github" / "workflows").exists():
     print("GitHub Actions workflows are not allowed for this task.")
     sys.exit(1)
 
+image_dir = root / "images"
+if not image_dir.is_dir():
+    print("Missing images/ directory")
+    sys.exit(1)
+
 class PageParser(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -37,6 +43,7 @@ class PageParser(HTMLParser):
         self.has_title = False
         self.has_lang = False
         self.links = []
+        self.images = []
         self.in_title = False
         self.title_text = ""
 
@@ -52,6 +59,8 @@ class PageParser(HTMLParser):
             self.links.append(attrs["href"])
         if tag == "link" and attrs.get("rel") == "stylesheet" and "href" in attrs:
             self.links.append(attrs["href"])
+        if tag == "img":
+            self.images.append(attrs)
 
     def handle_endtag(self, tag):
         if tag == "title":
@@ -71,7 +80,12 @@ html_files = [
     "visas.html",
     "payments.html",
     "checklist.html",
+    "credits.html",
 ]
+
+credits_text = (root / "credits.html").read_text(encoding="utf-8")
+used_images = set()
+guide_pages = html_files[:-1]
 
 for name in html_files:
     path = root / name
@@ -86,6 +100,10 @@ for name in html_files:
         errors.append(f"{name}: missing html lang")
     if "docs/monetization.md" in text:
         errors.append(f"{name}: monetization plan should not be linked from the site")
+    if name != "credits.html" and "credits.html" not in text:
+        errors.append(f"{name}: missing link to image credits")
+    if name in guide_pages and "Checked 20 December 2026" not in text and "checked 20 December 2026" not in text:
+        errors.append(f"{name}: missing checked date")
     for href in parser.links:
         if href.startswith(("http://", "https://", "mailto:", "#")):
             continue
@@ -95,6 +113,38 @@ for name in html_files:
         resolved = (path.parent / target).resolve()
         if not resolved.exists():
             errors.append(f"{name}: broken internal link {href}")
+    if name in guide_pages and not parser.images:
+        errors.append(f"{name}: expected local photographs")
+    for img in parser.images:
+        src = img.get("src", "")
+        if not src:
+            errors.append(f"{name}: img missing src")
+            continue
+        if src.startswith(("http://", "https://", "//")):
+            errors.append(f"{name}: hotlinked image {src}")
+            continue
+        resolved = (path.parent / src).resolve()
+        if not resolved.is_file():
+            errors.append(f"{name}: missing image file {src}")
+        if not img.get("alt"):
+            errors.append(f"{name}: img {src} missing alt text")
+        if not img.get("width") or not img.get("height"):
+            errors.append(f"{name}: img {src} missing width or height")
+        used_images.add(Path(src).name)
+        if Path(src).name not in credits_text:
+            errors.append(f"{name}: image {src} is not listed on credits.html")
+
+disk_images = {p.name for p in image_dir.iterdir() if p.is_file()}
+unused = sorted(disk_images - used_images)
+if unused:
+    errors.append("images on disk but unused: " + ", ".join(unused))
+for filename in sorted(disk_images):
+    if filename not in credits_text:
+        errors.append(f"credits.html does not mention {filename}")
+    block_ok = ("Author:" in credits_text and "License:" in credits_text and "Source:" in credits_text)
+    if not block_ok:
+        errors.append("credits.html is missing author, license, or source labels")
+        break
 
 if errors:
     print("Verification failed:")
@@ -102,5 +152,5 @@ if errors:
         print(" -", err)
     sys.exit(1)
 
-print("verify.sh: required files, viewport, titles, and internal links look good.")
+print(f"verify.sh: pages, links, {len(disk_images)} local images, and credits look good.")
 PY

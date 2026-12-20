@@ -14,9 +14,11 @@ This repository is a static site. It uses plain HTML and CSS. There are no GitHu
 | `visas.html` | Entry and visa basics, with official sources |
 | `payments.html` | Alipay, WeChat Pay, foreign cards, cash |
 | `checklist.html` | Before-you-go checklist |
+| `credits.html` | Photo sources, authors, and licenses |
 | `css/styles.css` | Shared styles |
+| `images/` | Local copies of openly licensed photographs |
 | `docs/monetization.md` | Internal monetization plan, not a site page |
-| `scripts/verify.sh` | Local HTML and link checks |
+| `scripts/verify.sh` | Local HTML, link, image, and credit checks |
 
 Factual claims about visas, card linking, fees, and app requirements cite a source and a checked date. Points that could not be verified are marked on the page.
 
@@ -47,4 +49,4 @@ Then open `http://127.0.0.1:8000/`.
 ./scripts/verify.sh
 ```
 
-The script checks that required files exist, that each HTML page has a viewport tag and a title, and that internal links resolve.
+The script checks that required files exist, that each HTML page has a viewport tag and a title, that internal links resolve, that every image file is stored locally with alt text and dimensions, and that every photograph is listed on `credits.html`.
