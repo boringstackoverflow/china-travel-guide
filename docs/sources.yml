@@ -1,0 +1,937 @@
+register: china-travel-guide-sources
+hash_method: sha256-normalized-visible-text-v1
+notes: Internal source register. Not a public guide page. Do not link from HTML.
+sources:
+- id: beijing-payment-services
+  url: https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html
+  title: 'Beijing municipal government: Payment Services'
+  publisher: Beijing Municipal Government
+  pages:
+  - index.html
+  - payments.html
+  - zh/payments.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: All merchants in China are required to accept RMB cash
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:225d03a9cca61eee609716d00ce95f351731e80248512049322d36b52c2a3318
+  hash_method: sha256-normalized-visible-text-v1
+- id: travelchina-sim-networks
+  url: https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU
+  title: 'Travel China (Ministry of Culture and Tourism): SIM Cards & Networks'
+  publisher: Ministry of Culture and Tourism, Travel China
+  pages:
+  - index.html
+  - apps.html
+  - online.html
+  - zh/online.html
+  last_checked: '2026-12-21'
+  key_sentence: Google, YouTube, Facebook, Instagram, and WhatsApp are not directly accessible in China
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:f6d720123231e5c85fbb9115ac7a7262480c15c5e48886ebca9105164872d0e5
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-unilateral-qa
+  url: https://en.nia.gov.cn/n147418/n147463/c243408/content.html
+  title: 'National Immigration Administration: Q&A on Unilateral Visa-Free Policy'
+  publisher: NIA
+  pages:
+  - index.html
+  - visas.html
+  - checklist.html
+  last_checked: '2026-12-20'
+  key_sentence: Nationals holding valid ordinary passports of 50 countries
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:396094e78d24c0c27bbfacc711a7b4ea14c9fe828e3fdf30e2a439aa12ec873a
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-unilateral-qa-zh
+  url: https://www.nia.gov.cn/n741440/n741577/c1829939/content.html
+  title: 'Chinese NIA page: unilateral visa-free Q&A'
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: 免签
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:69d9d2060c49c5d34ef5420a9f32468ca19aa1f3847a075a111c08f130f1bdbc
+  hash_method: sha256-normalized-visible-text-v1
+- id: mfa-visa-free-faq
+  url: https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
+  title: 'China Consular Service: FAQs on Visa-free Entry into China'
+  publisher: MFA China Consular Service
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: 免签
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:a67c756c78a84c8fd85b374960254cfb2724f644c75f652f85756893e0105256
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-visa-free-extend
+  url: https://en.nia.gov.cn/n147418/n147463/c243290/content.html
+  title: 'NIA: China Extends Visa-Free Policy for 49 Countries to 31 December 2028'
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: until December 31, 2028
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:261d0ff4d11b99b6c87ef4bb1507873509aa23ca04b42b822410c69e66274a7a
+  hash_method: sha256-normalized-visible-text-v1
+- id: mfa-mutual-exemption
+  url: https://cs.mfa.gov.cn/lh/lhqz_149493/list/202607/t20260713_11981384.html
+  title: 'China Consular Service: Mutual Visa Exemption List'
+  publisher: MFA China Consular Service
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: 互免
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:005dbbee6f9849ed9b73dc2219f484aa72f2d45569faa37b1446f424d013d519
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-visa-free-transit
+  url: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
+  title: 'NIA: Visa-Free Transit Policies'
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: '240'
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:18f473593208bd2422ab9c2cb01728f60f8a64fad57d67e3a383591dd79020a0
+  hash_method: sha256-normalized-visible-text-v1
+  related_urls:
+  - https://en.nia.gov.cn/n147413/c217834/content.html
+- id: nia-kyrgyzstan-vietnam
+  url: https://en.nia.gov.cn/n147413/c217834/content.html
+  title: NIA news on Kyrgyzstan and Vietnam
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: Kyrgyzstan
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:addd222379ff563f76cc20fb3cb1c412248cc846629ac13c37d96e40d265a5d7
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-ten-measures-2025
+  url: https://en.nia.gov.cn/n147418/n147468/c187308/content.html
+  title: 'NIA: Announcement on 10 new measures'
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: '240'
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:0025dce41dcef2251f3fa210813efa60b962f647625d5ed8f0400703d89d1b80
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-hainan-2026
+  url: https://www.nia.gov.cn/n741440/n741542/c1832135/content.html
+  title: NIA Announcement No. 9 of 2026 on Hainan measures
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: 海南
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: The Hainan measure letting eligible visitors enter or leave via Guangzhou Baiyun takes effect
+    on 1 February 2027. visas.html recorded it as not in force on 20 December 2026.
+  content_hash: sha256:8a0808810d01a3946d2ad77d7de9e1480e76ea7018f3a628483f67f49304f2d5
+  hash_method: sha256-normalized-visible-text-v1
+- id: visaforchina-hainan
+  url: https://www.visaforchina.cn/MNL4_EN/tongzhigonggao/593655702300528640.html
+  title: 'Chinese Visa Application Service Center: English text of the Hainan announcement'
+  publisher: Chinese Visa Application Service Center
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: Hainan
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:269520eec94a8bf66ce41701de5aea4257f633db8d17e5834eb67457cf094476
+  hash_method: sha256-normalized-visible-text-v1
+  related_urls:
+  - https://jm.china-embassy.gov.cn/eng/lsfw/in/202612/t20261218_12082191.htm
+- id: jamaica-embassy-hainan
+  url: https://jm.china-embassy.gov.cn/eng/lsfw/in/202612/t20261218_12082191.htm
+  title: Chinese Embassy in Jamaica copy of the Hainan country list
+  publisher: Chinese Embassy in Jamaica
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: Hainan
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:fbdb9e92b0ca2965c84fc7793408bc34c63615d6c3884d97853ecdf7456b1886
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-regional-visa-free
+  url: https://en.nia.gov.cn/n147418/n147463/c180637/content.html
+  title: 'NIA: Regional Visa-Free Entry Policies'
+  publisher: NIA
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: visa-free
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:8276bc54b6959fdb4d4474c9b92616ca9946077dbe0e75684eb36d4ff964a572
+  hash_method: sha256-normalized-visible-text-v1
+- id: mfa-visa-instructions
+  url: https://cs.mfa.gov.cn/lh/lhqz_149493/qzxz/202608/t20260806_11999100.html
+  title: 'China Consular Service: Visa Application Instructions'
+  publisher: MFA China Consular Service
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: 签证
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:2b4eaf6de734eb2bd0f1a7436be5ba3a43fc06248cae00c5e5962a924ad439ed
+  hash_method: sha256-normalized-visible-text-v1
+- id: mfa-visa-portal
+  url: https://consular.mfa.gov.cn/VISA/
+  title: China Online Visa Application
+  publisher: MFA China Consular Service
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: mfa-visa-project
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: JavaScript application shell. Recheck compares decoded HTML because the portal has almost no
+    visible text without a browser.
+  content_hash: sha256:2888f569482ccf4f078b168a88bc818f32ae8faddaa8427f547776d76e1f33cd
+  hash_method: sha256-normalized-visible-text-v1
+- id: us-embassy-visa
+  url: https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202509/t20250920_11712385.htm
+  title: 'Chinese Embassy in the United States: visa requirements'
+  publisher: Chinese Embassy in the United States
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: visa
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:643f941df056dd9d8be8fd5110892d4410c200929e3a629c2fc59b7ee8377a83
+  hash_method: sha256-normalized-visible-text-v1
+- id: visaforchina-home
+  url: https://www.visaforchina.cn/
+  title: Chinese Visa Application Service Center
+  publisher: Chinese Visa Application Service Center
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: 中国签证申请服务中心
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:17a848a7dab7e7d166fbc9e5b80feda01806d9e3cd6e7f1e58d0eab5c747fb0e
+  hash_method: sha256-normalized-visible-text-v1
+- id: uk-fcdo-entry
+  url: https://www.gov.uk/foreign-travel-advice/china/entry-requirements
+  title: 'UK FCDO: China entry requirements'
+  publisher: UK Foreign, Commonwealth & Development Office
+  pages:
+  - visas.html
+  last_checked: '2026-12-20'
+  key_sentence: passport
+  status: ok
+  kind: official-foreign
+  language: en
+  notes: ''
+  content_hash: sha256:b9e298dfe53e1a066ffccafcebf00709b2bfdc772d26e5819daa17167a893361
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-accommodation
+  url: https://en.nia.gov.cn/n147418/n147463/c237273/content.html
+  title: 'NIA: Online accommodation registration'
+  publisher: NIA
+  pages:
+  - visas.html
+  - apps.html
+  - checklist.html
+  last_checked: '2026-12-20'
+  key_sentence: '12367'
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:e25543df5b58a48edecace1d143d2c73002a69dd4e3e8b133e3616cb549f02ce
+  hash_method: sha256-normalized-visible-text-v1
+- id: shanghai-mobile-payments
+  url: https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
+  title: 'Shanghai government: How to use mobile payments in Shanghai'
+  publisher: Shanghai Municipal Government
+  pages:
+  - payments.html
+  - apps.html
+  - checklist.html
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: You can register with an overseas number before arriving in China
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:3c07c1afb9d721fdf7a1ad7601bda988abe47de3f4675007e36e9e2fd585b946
+  hash_method: sha256-normalized-visible-text-v1
+- id: alipayplus-mainland
+  url: https://www.alipayplus.com/pay-in-the-chinese-mainland/
+  title: 'Alipay+: Pay in the Chinese mainland'
+  publisher: Alipay+
+  pages:
+  - payments.html
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: International bank cards refer to cards of major international card networks
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:1f0cbb2d530c0bb24512cf13828c2c7e69eb1a22ac110206a4a2c5a334de7f49
+  hash_method: sha256-normalized-visible-text-v1
+- id: pcac-payment-guide
+  url: https://us.china-embassy.gov.cn/eng/zytz/202607/P020260702100674512445.pdf
+  title: 'Payment & Clearing Association of China: Guide to Payment Services in China'
+  publisher: Payment & Clearing Association of China, hosted by the Chinese Embassy in the United States
+  pages:
+  - payments.html
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: You can withdraw RMB cash from ATMs that accept international bank cards
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:8b009a40411367e1feef7fca3503ae5d57bae87c636f78d8b7a03796d1b5c68f
+  hash_method: sha256-normalized-visible-text-v1
+- id: wechat-international-cards
+  url: https://cs.help.wechat.com/hc/en-us/articles/11975770896271-How-to-Set-Up-International-Cards-for-Weixin-Pay
+  title: 'WeChat Help Center: How to Set Up International Cards for Weixin Pay'
+  publisher: WeChat / Tencent
+  pages:
+  - payments.html
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: international
+  status: unreachable
+  kind: platform
+  language: en
+  notes: ''
+- id: tencent-mobile-payment
+  url: https://www.tencent.com/mobile-payment-solutions-for-your-china-journey-a-practical-guide/
+  title: 'Tencent: Mobile Payment Solutions for Your China Journey'
+  publisher: Tencent
+  pages:
+  - payments.html
+  last_checked: '2026-12-20'
+  key_sentence: Weixin Pay
+  status: unreachable
+  kind: platform
+  language: en
+  notes: ''
+- id: shanghai-overseas-cards
+  url: https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+  title: 'Shanghai government: Pay with overseas bank cards'
+  publisher: Shanghai Municipal Government
+  pages:
+  - payments.html
+  last_checked: '2026-12-20'
+  key_sentence: overseas
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:b15b5654604d30d22f514bfee672d9e376cb5ecae5b5f1068756935e31b854d2
+  hash_method: sha256-normalized-visible-text-v1
+- id: amex-china
+  url: https://www.americanexpress.com/en-sg/business/merchant/explore-china-with-amex/
+  title: 'American Express: Explore China with your Amex'
+  publisher: American Express
+  pages:
+  - payments.html
+  last_checked: '2026-12-20'
+  key_sentence: American Express
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:7e7e23e59f788d467b0f1ec826c4f8242625fea8423f1a6cc00bd2c09161788a
+  hash_method: sha256-normalized-visible-text-v1
+- id: alipay-amex-2025
+  url: https://idocs.alipay.com/intl-website/intl-website/en/american-express-and-alipay-to-enable-seamless-payments-for-international-travelers-in-china
+  title: 'Alipay: American Express and Alipay announcement'
+  publisher: Alipay
+  pages:
+  - payments.html
+  last_checked: '2026-12-20'
+  key_sentence: American Express
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:4ca14836f5230f9858fb720ebd6f9385a00d1f99f01ec4bea551fcc898b8927d
+  hash_method: sha256-normalized-visible-text-v1
+- id: wechat-card-limits
+  url: https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?id=2307257v3auq230725eifffi&opcode=2&pid=1003394&t=help_center%2Fw_topic_detail
+  title: 'WeChat Help Center: international card limits and fees'
+  publisher: WeChat / Tencent
+  pages:
+  - payments.html
+  last_checked: '2026-12-20'
+  key_sentence: '200'
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:79f78a52145684a6b773886db47d319e6b368bce747f1827dd2d5c16fbe86990
+  hash_method: sha256-normalized-visible-text-v1
+- id: uk-fcdo-safety
+  url: https://www.gov.uk/foreign-travel-advice/china/safety-and-security
+  title: 'UK FCDO: China travel advice, safety and security'
+  publisher: UK Foreign, Commonwealth & Development Office
+  pages:
+  - online.html
+  - apps.html
+  - zh/online.html
+  last_checked: '2026-12-21'
+  key_sentence: Some services are permanently blocked, including
+  status: ok
+  kind: official-foreign
+  language: en
+  notes: ''
+  content_hash: sha256:afa14fc44270890b96c99b5cfe6ef9bdfba0db99b3be2d4d38d50fc203c666d7
+  hash_method: sha256-normalized-visible-text-v1
+- id: apple-esim-mainland
+  url: https://support.apple.com/en-us/123879
+  title: 'Apple Support: Using eSIM with your iPhone in China mainland'
+  publisher: Apple
+  pages:
+  - online.html
+  - zh/online.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: Other iPhone models, including those purchased outside of China mainland, are unable to
+    install an eSIM profile from carriers in China mainland.
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:3ab83c61f889eb01179e067a4f1f95b957d50c7caab23193bc51bad8b63eab49
+  hash_method: sha256-normalized-visible-text-v1
+- id: tianjin-sim-foreign
+  url: https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html
+  title: 'Tianjin Communications Administration: SIM guide for foreign nationals'
+  publisher: Tianjin Communications Administration
+  pages:
+  - online.html
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: 护照
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:e5d7339f06d5e64eae681dd91dbf7431bfa824f79e008988d8bcd71c4f98769e
+  hash_method: sha256-normalized-visible-text-v1
+- id: cac-international-networking
+  url: https://www.cac.gov.cn/1996-02/06/c_126468621.htm
+  title: 'Cyberspace Administration of China: Interim Provisions on International Networking'
+  publisher: Cyberspace Administration of China
+  pages:
+  - online.html
+  - zh/online.html
+  last_checked: '2026-12-21'
+  key_sentence: 任何单位和个人不得自行建立或者使用其他信道进行国际联网
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:e50503c3bf9b986a8d0ea06967ebd72ca6a5ccd2e344424b8b7b3080d9882b60
+  hash_method: sha256-normalized-visible-text-v1
+- id: sanya-international-networking
+  url: https://gaj.sanya.gov.cn/gajsite/fggwxx/202510/523147abfc9a4bafb069285b1289e29f.shtml
+  title: 'Sanya Public Security Bureau: 2024 revised text of the same State Council provisions'
+  publisher: Sanya Public Security Bureau
+  pages:
+  - online.html
+  - zh/online.html
+  last_checked: '2026-12-21'
+  key_sentence: 任何单位和个人不得自行建立或者使用其他信道进行国际联网
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:561c8327a20d91e4a0079145d47ae4976952b72122838b1aa0c610d8864a2966
+  hash_method: sha256-normalized-visible-text-v1
+- id: shanghai-amap
+  url: https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
+  title: 'Shanghai government: A guide to using AMap in English'
+  publisher: Shanghai Municipal Government
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: AMap
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:979479471204a7585a8468cd0a18679f5fc81620abc49785d642690a74abe27a
+  hash_method: sha256-normalized-visible-text-v1
+- id: apple-maps-privacy
+  url: https://www.apple.com/legal/privacy/data/en/apple-maps/
+  title: 'Apple: Apple Maps & Privacy'
+  publisher: Apple
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: Amap
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:282980ead4cf4698670ec206cf30905587911c4a47a0c84fa7e25de7c84b6b7f
+  hash_method: sha256-normalized-visible-text-v1
+- id: shanghai-translation-apps
+  url: https://english.shanghai.gov.cn/en-UsefulApps/20241211/5ff10b950a874fd3a54bd0584235f7a2.html
+  title: 'Shanghai government: 8 translation tools'
+  publisher: Shanghai Municipal Government
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: Translat
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:70e780e82b16461c07da213fee5c05071a5827823f3a7efb39c979f432c9542f
+  hash_method: sha256-normalized-visible-text-v1
+- id: didi-google-play
+  url: https://play.google.com/store/apps/details?hl=en_US&id=com.sdu.didi.psnger
+  title: 'Google Play: DiDi China: Ride Hailing'
+  publisher: DiDi / Google Play
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: DiDi
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:4c9b7537bbd7574e52e1d255fcd8e0df359423f57be54a1796b4cf9978e7a061
+  hash_method: sha256-normalized-visible-text-v1
+- id: beijing-ride-hailing
+  url: https://english.beijing.gov.cn/travellinginbeijing/transportation/202006/t20200623_1931439.html
+  title: 'Beijing municipal government: Taxis & Ride-Hailing'
+  publisher: Beijing Municipal Government
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: DiDi
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:969beb86f41a7efa0a505eb29e4a3093747ca690d77da9baef107a5b8609d75a
+  hash_method: sha256-normalized-visible-text-v1
+- id: hunan-ride-hailing
+  url: https://www.enghunan.gov.cn/hneng/Services/Live/Transportation/UrbanTransport/202506/t20250605_33692321.html
+  title: 'Hunan government: How to Book Online Ride-hailing Services'
+  publisher: Hunan Provincial Government
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: ride
+  status: unreachable
+  kind: official-cn
+  language: en
+  notes: ''
+- id: railway-12306-en
+  url: https://www.12306.cn/en/index.html
+  title: China Railway 12306 English site
+  publisher: China Railway 12306
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: '12306'
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:086bd5cabee31baf6690e02c474104fe06ddffc62c6fdf4d33642e2e25c0308f
+  hash_method: sha256-normalized-visible-text-v1
+- id: railway-12306-en-register
+  url: https://www.12306.cn/en/register.html
+  title: 12306 English registration
+  publisher: China Railway 12306
+  pages:
+  - apps.html
+  - zh/apps.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: At present, only foreign passports are accepted for registration.
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:c4906920bfdb2c5d70d83b2acccc9a3c9f551ebfb08b7782f3dde34b27812695
+  hash_method: sha256-normalized-visible-text-v1
+- id: railway-12306-en-faq
+  url: https://www.12306.cn/en/faq.html
+  title: 12306 English FAQ
+  publisher: China Railway 12306
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: passport
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+  content_hash: sha256:29d04af57fdd742a705640ea6e58f641b7612379ad767ef5d578b81d12b37ad0
+  hash_method: sha256-normalized-visible-text-v1
+- id: beijing-12306-verify
+  url: https://wb.beijing.gov.cn/home/index/wsjx/202401/t20240115_3535596.html
+  title: 'Beijing Foreign Affairs Office: Guide to Identity Verification for Buying Train Tickets'
+  publisher: Beijing Foreign Affairs Office
+  pages:
+  - apps.html
+  last_checked: '2026-12-20'
+  key_sentence: '12306'
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:d4ed65f1e98444b6ad4159a8182abc0e147707b21e6613b29a71f6cff248c160
+  hash_method: sha256-normalized-visible-text-v1
+- id: mfa-passport-travel-doc
+  url: https://www.fmprc.gov.cn/wjbzwfwpt/byw/hzlxz/
+  title: 外交部：护照/旅行证
+  publisher: MFA China
+  pages:
+  - zh/entry.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 海外中国公民可通过下载“中国领事”APP在线办理护照旅行证
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:1df6fe306b47534aa832a315695298b1c889ea5d7d27c2f62578522bef9a7dc8
+  hash_method: sha256-normalized-visible-text-v1
+- id: cs-mfa-passport-travel-doc
+  url: https://cs.mfa.gov.cn/zggmcgx/hzlxz_149470/
+  title: 中国领事服务网：护照/旅行证
+  publisher: MFA China Consular Service
+  pages:
+  - zh/entry.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 自2022年1月29日起，境外普通护照、旅行证业务均可通过“中国领事”APP申请办理
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:9e669dce476a3641e6b20ebf66e5e1775638b3aca589c3266097de70c6caf7bb
+  hash_method: sha256-normalized-visible-text-v1
+- id: cs-mfa-passport-law
+  url: https://cs.mfa.gov.cn/bgzlx/flfg_149467/202607/t20260713_11980962.html
+  title: 中国领事服务网：《中华人民共和国护照法》
+  publisher: MFA China Consular Service
+  pages:
+  - zh/entry.html
+  last_checked: '2026-12-21'
+  key_sentence: 短期出国的公民在国外发生护照遗失、被盗或者损毁不能使用等情形，应当向中华人民共和国驻外使馆、领馆或者外交部委托的其他驻外机构申请中华人民共和国旅行证
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:c0ed594604a383e0792ee10035be02fd45e48836400ac732d07b26c55c068871
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-exit-entry-handbook
+  url: https://www.nia.gov.cn/n794014/n1050181/n1050479/c1197066/content.html
+  title: 国家移民管理局：出入境证件简明手册
+  publisher: NIA
+  pages:
+  - zh/entry.html
+  - zh/index.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 定居国外的中国公民，也就是大家所说的华侨，仍持用中华人民共和国普通护照
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:4fdcba3fbc1560463102ff360494589d0de01655088cc29e8c445c7dfb72c54b
+  hash_method: sha256-normalized-visible-text-v1
+- id: cs-mfa-nationality-law
+  url: https://cs.mfa.gov.cn/bgzlx/flfg_149467/202607/t20260713_11980961.html
+  title: 中国领事服务网：《中华人民共和国国籍法》
+  publisher: MFA China Consular Service
+  pages:
+  - zh/entry.html
+  - zh/index.html
+  last_checked: '2026-12-21'
+  key_sentence: 中华人民共和国不承认中国公民具有双重国籍
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:c7b8f5d9aa87b2b12a06897943b3a0639a80e807e444bc36285b9cf38eaa36f3
+  hash_method: sha256-normalized-visible-text-v1
+- id: npc-nationality-law
+  url: http://www.npc.gov.cn/WZWSREL3pncmR3L25wYy9nYWRiemwvYW1kYmRqXzEyLzIwMTItMDYvMDYvY29udGVudF8xNzI0Mzg5Lmh0bQ==
+  title: 中国人大网：《中华人民共和国国籍法》
+  publisher: National People's Congress
+  pages:
+  - zh/entry.html
+  last_checked: '2026-12-21'
+  key_sentence: 定居外国的中国公民，自愿加入或取得外国国籍的，即自动丧失中国国籍
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:ab9b9b19a31e1de72a60ef6f6154ea720d766609de70c4c0e28b164f7d9edc3f
+  hash_method: sha256-normalized-visible-text-v1
+- id: changzhou-foreign-nationality-passport
+  url: https://wsb.changzhou.gov.cn/html/wsb/2024/MBCNJFPA_0902/6507.html
+  title: 常州外事网转载：加入外国国籍后，中国护照如何处理？
+  publisher: Changzhou Foreign Affairs Office, citing China Consular Service
+  pages:
+  - zh/entry.html
+  last_checked: '2026-12-21'
+  key_sentence: 无论原持的中国护照是否有效，均不能继续用于出入境
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: Repost of a China Consular Service note dated 2 September 2024. Prefer the embassy and consulate
+    originals also cited on zh/entry.html.
+  content_hash: sha256:30b2d6e7551ab0c00459547558126d8d88227fc2e242805972fa4b984179b29a
+  hash_method: sha256-normalized-visible-text-v1
+- id: canada-embassy-passport-qa
+  url: https://ca.china-embassy.gov.cn/lsyw/lszj/hzlxz00/202307/t20230718_11114506.htm
+  title: 中国驻加拿大大使馆：护照旅行证简介问答
+  publisher: Chinese Embassy in Canada
+  pages:
+  - zh/entry.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 中国公民加入外国籍后，无论其所持中国护照是否有效，均不能继续用于出入境
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: Canadian embassy page. Also lists PRC travel documents for Chinese-citizen Hong Kong or Macao
+    residents without a valid 回乡证, and for Chinese-citizen Taiwan residents without a valid 台胞证. Do not
+    treat every local procedure on this page as worldwide.
+  content_hash: sha256:e417e97abc24bbd2371ac8b431dc73f781bf112a9568903bed220648b53ab6ad
+  hash_method: sha256-normalized-visible-text-v1
+- id: montreal-consulate-passport-qa
+  url: https://montreal.china-consulate.gov.cn/zjfw/lszj/hzlxz/cjwd/202108/t20210827_9021020.htm
+  title: 中国驻蒙特利尔总领馆：申请护照、旅行证件常见问题解答
+  publisher: Chinese Consulate-General in Montreal
+  pages:
+  - zh/entry.html
+  last_checked: '2026-12-21'
+  key_sentence: 中国公民加入外国籍后，无论其所持中国护照是否有效，均不能继续用于出入境
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: Montreal consulate Q&A. Geographic scope is that post's consular district.
+  content_hash: sha256:d05efa14fe95f78b97ba409fffdf2901f8c09ed7f0256ef2af1adc511196b4da
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-hkmo-permit-guide
+  url: https://www.nia.gov.cn/n741445/n741604/n1787219/n1795772/c1792480/content.html
+  title: 国家移民管理局：港澳居民来往内地通行证签发服务指南
+  publisher: NIA
+  pages:
+  - zh/entry.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 本指南适用于港澳居民申请港澳居民来往内地通行证
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:d4cd820215a37022dc718085a371a086dc688ccbe7292d8b50c188e879cb3694
+  hash_method: sha256-normalized-visible-text-v1
+- id: nia-taiwan-permit-guide
+  url: https://www.nia.gov.cn/n741445/n741604/n1787219/c1791128/content.html
+  title: 国家移民管理局：台湾居民来往大陆通行证签发服务指南
+  publisher: NIA
+  pages:
+  - zh/entry.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 居住在台湾地区的中国公民
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:0d45ff60b82cbc25ec2f492714a5a2035876ca652c028db9de90b85eae3fd84c
+  hash_method: sha256-normalized-visible-text-v1
+- id: denpasar-consulate-travel-qa
+  url: https://denpasar.china-consulate.gov.cn/lsfw/lszj/hzlxz/cjwtjd/202412/t20241219_11505814.htm
+  title: 中国驻登巴萨总领馆：领区中国公民护照、旅行证业务问答
+  publisher: Chinese Consulate-General in Denpasar
+  pages:
+  - zh/entry.html
+  last_checked: '2026-12-21'
+  key_sentence: 中国香港、澳门居民前往内地，应持用公安机关颁发的有效港澳居民来往内地通行证
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: Denpasar consulate Q&A dated 29 November 2024. Consular district covers Bali and nearby Indonesian
+    provinces named on the post site. Do not generalise Denpasar-only procedure to every country.
+  content_hash: sha256:1d763dba1a3f7a0184e8f894b01da761fcd3d369281a247e0edd0f6eaab90b93
+  hash_method: sha256-normalized-visible-text-v1
+- id: railway-12306-zh-register
+  url: https://kyfw.12306.cn/otn/gonggao/register.html
+  title: 12306：用户注册常见问题
+  publisher: China Railway 12306
+  pages:
+  - zh/apps.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 中华人民共和国居民身份证（含中华人民共和国临时居民身份证），中华人民共和国护照
+  status: ok
+  kind: official-cn
+  language: zh
+  notes: ''
+  content_hash: sha256:4098b2f06362983aed35c825f2ae880b5b0bd91584f6ebf19d00ceb1472b2a5a
+  hash_method: sha256-normalized-visible-text-v1
+- id: wechat-pay-domestic-cards
+  url: https://pay.weixin.qq.com/doc/user/4021838768
+  title: 微信支付用户手册：银行卡
+  publisher: WeChat Pay
+  pages:
+  - zh/payments.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 微信支付支持绑定账户实名者本人的银行卡（大陆发卡行发行）
+  status: ok
+  kind: platform
+  language: zh
+  notes: ''
+  content_hash: sha256:264532b4a138563464b684fbb3f11e1e2786d56ffa558a1afda88a3c03dfcda0
+  hash_method: sha256-normalized-visible-text-v1
+- id: wechat-open-mainland-wallet
+  url: https://cs.help.wechat.com/hc/zh-cn/articles/11975784480015-%E5%A6%82%E4%BD%95%E5%BC%80%E9%80%9A%E5%A4%A7%E9%99%86%E9%92%B1%E5%8C%85
+  title: WeChat 帮助中心：如何开通大陆钱包？
+  publisher: WeChat / Tencent
+  pages:
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: 点选「我」>「支付与服务」>「钱包」
+  status: unreachable
+  kind: platform
+  language: zh
+  notes: ''
+- id: wechat-foreign-card-zh
+  url: https://cs.help.wechat.com/hc/zh-cn/articles/11975770896271-%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%A4%96%E5%8D%A1%E7%BB%91%E5%AE%9A%E5%92%8C%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97
+  title: WeChat 帮助中心：微信支付外卡绑定和使用指南
+  publisher: WeChat / Tencent
+  pages:
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: 港澳居民来往内地通行证、台湾居民来往大陆通行证、护照
+  status: unreachable
+  kind: platform
+  language: zh
+  notes: ''
+- id: alipayhk-cross-border
+  url: https://www.alipayhk.com/zh/cross-border-payment/
+  title: AlipayHK：跨境付款教學
+  publisher: AlipayHK
+  pages:
+  - zh/payments.html
+  - zh/checklist.html
+  last_checked: '2026-12-21'
+  key_sentence: 使用香港手機號碼註冊
+  status: ok
+  kind: platform
+  language: zh
+  notes: ''
+  content_hash: sha256:c8e23a736a2bd5e174aa3fc357ea90db241d8c2c21066747d22580aa56c68527
+  hash_method: sha256-normalized-visible-text-v1
+- id: wechat-pay-hk
+  url: https://pay.wechat.com/h5/en/index.shtml
+  title: WeChat Pay HK
+  publisher: WeChat Pay Hong Kong
+  pages:
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: By registering WeChat with a Hong Kong mobile number, you can access WeChat Pay HK
+  status: ok
+  kind: platform
+  language: en
+  notes: ''
+  content_hash: sha256:9c3d4e236c3ff48681bd4754f4d7345f0cc773178dd6a1fc3b9102b8afd882c6
+  hash_method: sha256-normalized-visible-text-v1
+- id: mpay-mainland-cross-border
+  url: https://www.macaupass.com/news_detail/823
+  title: 澳門通：MPay開通中國內地、香港及海外跨境支付，哪些用戶可用呢？
+  publisher: Macau Pass
+  pages:
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: 目前只有澳門居民才可用
+  status: ok
+  kind: platform
+  language: zh
+  notes: ''
+  content_hash: sha256:74fe8b247b8046f66c9bce72db70b96d752679a73648e082eae4b26af59b718a
+  hash_method: sha256-normalized-visible-text-v1
+- id: alipay-hmt-auth
+  url: https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=215132
+  title: 支付宝服务中心：港澳台及海外用户申请个人认证流程
+  publisher: Alipay
+  pages:
+  - zh/payments.html
+  last_checked: '2026-12-21'
+  key_sentence: 台湾用户可提供：台湾居民来往大陆通行证
+  status: ok
+  kind: platform
+  language: zh
+  notes: ''
+  content_hash: sha256:2b6e36776bbf728d43e9563c55113270c6e248eddf1c4b333fc9e7bf18dc7c53
+  hash_method: sha256-normalized-visible-text-v1

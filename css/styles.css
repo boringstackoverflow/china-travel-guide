@@ -30,6 +30,21 @@ html {
   scroll-behavior: smooth;
 }
 
+html[lang="zh-Hans"] body,
+html[lang="zh-Hans"] .brand,
+html[lang="zh-Hans"] h1,
+html[lang="zh-Hans"] h2,
+html[lang="zh-Hans"] h3,
+html[lang="zh-Hans"] .hero h1,
+html[lang="zh-Hans"] .page-banner h1 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "WenQuanYi Micro Hei", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Keep B1/B2/B3 headings visible below the sticky header on in-page jumps. */
+html[lang="zh-Hans"] :target {
+  scroll-margin-top: 5.5rem;
+}
+
 body {
   margin: 0;
   font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;

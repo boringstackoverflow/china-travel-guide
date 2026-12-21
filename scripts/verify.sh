@@ -7,7 +7,14 @@ cd "$root"
 python3 - <<'PY'
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 import sys
+
+try:
+    import yaml
+except ImportError:
+    print("PyYAML is required: python3 -m pip install pyyaml")
+    sys.exit(1)
 
 root = Path(".").resolve()
 required = [
@@ -18,8 +25,17 @@ required = [
     "payments.html",
     "checklist.html",
     "credits.html",
+    "zh/index.html",
+    "zh/entry.html",
+    "zh/payments.html",
+    "zh/apps.html",
+    "zh/online.html",
+    "zh/checklist.html",
     "css/styles.css",
     "docs/monetization.md",
+    "docs/sources.yml",
+    "docs/sources-recheck.md",
+    "scripts/recheck-sources.py",
     "README.md",
 ]
 missing = [p for p in required if not (root / p).is_file()]
@@ -31,6 +47,16 @@ if (root / ".github" / "workflows").exists():
     print("GitHub Actions workflows are not allowed for this task.")
     sys.exit(1)
 
+for banned in [
+    "changed.html",
+    "changelog.html",
+    "zh/changed.html",
+    "zh/changelog.html",
+]:
+    if (root / banned).exists():
+        print(f"Public changelog file is not allowed: {banned}")
+        sys.exit(1)
+
 image_dir = root / "images"
 if not image_dir.is_dir():
     print("Missing images/ directory")
@@ -41,7 +67,7 @@ class PageParser(HTMLParser):
         super().__init__()
         self.has_viewport = False
         self.has_title = False
-        self.has_lang = False
+        self.lang = ""
         self.links = []
         self.images = []
         self.in_title = False
@@ -50,7 +76,7 @@ class PageParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "html" and attrs.get("lang"):
-            self.has_lang = True
+            self.lang = attrs.get("lang")
         if tag == "meta" and attrs.get("name", "").lower() == "viewport":
             self.has_viewport = True
         if tag == "title":
@@ -73,7 +99,7 @@ class PageParser(HTMLParser):
             self.title_text += data
 
 errors = []
-html_files = [
+english_files = [
     "index.html",
     "apps.html",
     "online.html",
@@ -82,10 +108,101 @@ html_files = [
     "checklist.html",
     "credits.html",
 ]
+zh_files = [
+    "zh/index.html",
+    "zh/entry.html",
+    "zh/payments.html",
+    "zh/apps.html",
+    "zh/online.html",
+    "zh/checklist.html",
+]
+html_files = english_files + zh_files
+guide_pages = [name for name in english_files if name != "credits.html"]
 
 credits_text = (root / "credits.html").read_text(encoding="utf-8")
 used_images = set()
-guide_pages = html_files[:-1]
+
+register = yaml.safe_load((root / "docs" / "sources.yml").read_text(encoding="utf-8"))
+sources = register.get("sources") if isinstance(register, dict) else None
+if not isinstance(sources, list) or not sources:
+    print("docs/sources.yml must contain a sources list")
+    sys.exit(1)
+
+required_fields = ["id", "url", "title", "publisher", "pages", "last_checked"]
+register_by_url = {}
+for entry in sources:
+    for field in required_fields:
+        if not entry.get(field):
+            errors.append(f"sources.yml entry missing {field}: {entry.get('id')}")
+    if not entry.get("key_sentence") and not entry.get("content_hash"):
+        errors.append(f"sources.yml entry needs key_sentence or content_hash: {entry.get('id')}")
+    if entry.get("content_hash") and not entry.get("hash_method"):
+        errors.append(f"sources.yml entry with content_hash needs hash_method: {entry.get('id')}")
+    if entry.get("status") not in {"ok", "changed", "unreachable", "superseded"}:
+        errors.append(f"sources.yml entry has invalid status: {entry.get('id')}")
+    url = entry.get("url")
+    if url in register_by_url:
+        errors.append(f"duplicate register url: {url}")
+    register_by_url[url] = entry
+
+seed_urls = [
+    "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html",
+    "https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU",
+    "https://en.nia.gov.cn/n147418/n147463/c243408/content.html",
+    "https://www.nia.gov.cn/n741440/n741577/c1829939/content.html",
+    "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/",
+    "https://en.nia.gov.cn/n147418/n147463/c243290/content.html",
+    "https://cs.mfa.gov.cn/lh/lhqz_149493/list/202607/t20260713_11981384.html",
+    "https://en.nia.gov.cn/n147418/n147463/c183412/content.html",
+    "https://en.nia.gov.cn/n147413/c217834/content.html",
+    "https://en.nia.gov.cn/n147418/n147468/c187308/content.html",
+    "https://www.nia.gov.cn/n741440/n741542/c1832135/content.html",
+    "https://www.visaforchina.cn/MNL4_EN/tongzhigonggao/593655702300528640.html",
+    "https://jm.china-embassy.gov.cn/eng/lsfw/in/202612/t20261218_12082191.htm",
+    "https://en.nia.gov.cn/n147418/n147463/c180637/content.html",
+    "https://cs.mfa.gov.cn/lh/lhqz_149493/qzxz/202608/t20260806_11999100.html",
+    "https://consular.mfa.gov.cn/VISA/",
+    "https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202509/t20250920_11712385.htm",
+    "https://www.visaforchina.cn/",
+    "https://www.gov.uk/foreign-travel-advice/china/entry-requirements",
+    "https://en.nia.gov.cn/n147418/n147463/c237273/content.html",
+    "https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html",
+    "https://www.alipayplus.com/pay-in-the-chinese-mainland/",
+    "https://us.china-embassy.gov.cn/eng/zytz/202607/P020260702100674512445.pdf",
+    "https://cs.help.wechat.com/hc/en-us/articles/11975770896271-How-to-Set-Up-International-Cards-for-Weixin-Pay",
+    "https://www.tencent.com/mobile-payment-solutions-for-your-china-journey-a-practical-guide/",
+    "https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html",
+    "https://www.americanexpress.com/en-sg/business/merchant/explore-china-with-amex/",
+    "https://idocs.alipay.com/intl-website/intl-website/en/american-express-and-alipay-to-enable-seamless-payments-for-international-travelers-in-china",
+    "https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?id=2307257v3auq230725eifffi&opcode=2&pid=1003394&t=help_center%2Fw_topic_detail",
+    "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+    "https://support.apple.com/en-us/123879",
+    "https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html",
+    "https://www.cac.gov.cn/1996-02/06/c_126468621.htm",
+    "https://gaj.sanya.gov.cn/gajsite/fggwxx/202510/523147abfc9a4bafb069285b1289e29f.shtml",
+    "https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html",
+    "https://www.apple.com/legal/privacy/data/en/apple-maps/",
+    "https://english.shanghai.gov.cn/en-UsefulApps/20241211/5ff10b950a874fd3a54bd0584235f7a2.html",
+    "https://play.google.com/store/apps/details?hl=en_US&id=com.sdu.didi.psnger",
+    "https://english.beijing.gov.cn/travellinginbeijing/transportation/202006/t20200623_1931439.html",
+    "https://www.enghunan.gov.cn/hneng/Services/Live/Transportation/UrbanTransport/202506/t20250605_33692321.html",
+    "https://www.12306.cn/en/index.html",
+    "https://www.12306.cn/en/register.html",
+    "https://www.12306.cn/en/faq.html",
+    "https://wb.beijing.gov.cn/home/index/wsjx/202401/t20240115_3535596.html",
+]
+for url in seed_urls:
+    if url not in register_by_url:
+        errors.append(f"seed URL missing from docs/sources.yml: {url}")
+
+must_verify_needles = [
+    ("zh/index.html", "在外国出生"),
+    ("zh/entry.html", "在外国出生"),
+    ("zh/payments.html", "境外发行的银行卡"),
+    ("zh/payments.html", "代付"),
+    ("zh/apps.html", "持中国居民身份证"),
+    ("zh/checklist.html", "海关"),
+]
 
 for name in html_files:
     path = root / name
@@ -96,16 +213,43 @@ for name in html_files:
         errors.append(f"{name}: missing viewport meta")
     if not parser.has_title:
         errors.append(f"{name}: missing title")
-    if not parser.has_lang:
-        errors.append(f"{name}: missing html lang")
+    if name in zh_files:
+        if parser.lang != "zh-Hans":
+            errors.append(f"{name}: html lang must be zh-Hans")
+        if "来源核查日期" not in text or "2026年12月21日" not in text:
+            errors.append(f"{name}: missing Chinese checked date")
+        if "credits.html" not in text:
+            errors.append(f"{name}: missing link to image credits")
+        if not parser.images:
+            errors.append(f"{name}: expected local photographs")
+        if "What changed" in text or "changelog" in text.lower():
+            errors.append(f"{name}: public changelog text is not allowed")
+    else:
+        if not parser.lang:
+            errors.append(f"{name}: missing html lang")
+        if name != "credits.html" and "credits.html" not in text:
+            errors.append(f"{name}: missing link to image credits")
+        if name in guide_pages and "Checked 20 December 2026" not in text and "checked 20 December 2026" not in text:
+            errors.append(f"{name}: missing checked date")
+        if 'href="zh/index.html"' not in text and "href='zh/index.html'" not in text:
+            errors.append(f"{name}: missing 回国 navigation link")
+        if "回国" not in text:
+            errors.append(f"{name}: missing 回国 label")
     if "docs/monetization.md" in text:
         errors.append(f"{name}: monetization plan should not be linked from the site")
-    if name != "credits.html" and "credits.html" not in text:
-        errors.append(f"{name}: missing link to image credits")
-    if name in guide_pages and "Checked 20 December 2026" not in text and "checked 20 December 2026" not in text:
-        errors.append(f"{name}: missing checked date")
+    if "docs/sources.yml" in text or "sources.yml" in text:
+        errors.append(f"{name}: docs/sources.yml should not be linked from the site")
     for href in parser.links:
         if href.startswith(("http://", "https://", "mailto:", "#")):
+            if href.startswith(("http://", "https://")):
+                clean = href.replace("&amp;", "&")
+                if name != "credits.html" and "wikimedia.org" not in clean and "creativecommons.org" not in clean:
+                    if clean not in register_by_url:
+                        errors.append(f"{name}: cited URL missing from docs/sources.yml: {clean}")
+                    else:
+                        pages = register_by_url[clean].get("pages") or []
+                        if name not in pages:
+                            errors.append(f"{name}: docs/sources.yml pages list missing {name} for {clean}")
             continue
         target = href.split("#", 1)[0]
         if not target:
@@ -146,11 +290,34 @@ for filename in sorted(disk_images):
         errors.append("credits.html is missing author, license, or source labels")
         break
 
+for name, needle in must_verify_needles:
+    text = (root / name).read_text(encoding="utf-8")
+    if needle not in text:
+        errors.append(f"{name}: expected carried-forward item mentioning {needle}")
+        continue
+    # The nearby unverified marker must exist on the same page.
+    if "未核实" not in text:
+        errors.append(f"{name}: carried-forward item is not marked 未核实")
+
+# Citation proximity: Chinese guide pages that make sourced claims should
+# include superscript citations or an unverified marker.
+for name in zh_files:
+    text = (root / name).read_text(encoding="utf-8")
+    if "<sup>" not in text and "未核实" not in text:
+        errors.append(f"{name}: expected citations or 未核实 markers")
+
+index_text = (root / "index.html").read_text(encoding="utf-8")
+if "What changed" in index_text or "changelog" in index_text.lower():
+    errors.append("index.html: public changelog section is not allowed")
+
 if errors:
     print("Verification failed:")
     for err in errors:
         print(" -", err)
     sys.exit(1)
 
-print(f"verify.sh: pages, links, {len(disk_images)} local images, and credits look good.")
+print(
+    f"verify.sh: pages, links, {len(disk_images)} local images, credits, "
+    f"Chinese pages, and {len(sources)} registered sources look good."
+)
 PY
