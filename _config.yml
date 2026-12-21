@@ -1,0 +1,5 @@
+# Keep non-site material off the GitHub Pages build.
+exclude:
+  - docs
+  - scripts
+  - README.md

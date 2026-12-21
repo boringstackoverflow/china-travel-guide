@@ -1,52 +1,27 @@
 # China Travel Guide
 
-Free China travel guide for foreign visitors: apps, connectivity, visas, and paying with foreign cards.
-
-This repository is a static site. It uses plain HTML and CSS. There are no GitHub Actions, no analytics scripts, and no payment or ad code.
-
-## Site structure
-
-| Path | What it is |
-| --- | --- |
-| `index.html` | Home page |
-| `apps.html` | Apps to install before arrival |
-| `online.html` | eSIM, local SIM, roaming, hotel Wi-Fi, VPN caveats |
-| `visas.html` | Entry and visa basics, with official sources |
-| `payments.html` | Alipay, WeChat Pay, foreign cards, cash |
-| `checklist.html` | Before-you-go checklist |
-| `credits.html` | Photo sources, authors, and licenses |
-| `css/styles.css` | Shared styles |
-| `images/` | Local copies of openly licensed photographs |
-| `docs/monetization.md` | Internal monetization plan, not a site page |
-| `scripts/verify.sh` | Local HTML, link, image, and credit checks |
-
-Factual claims about visas, card linking, fees, and app requirements cite a source and a checked date. Points that could not be verified are marked on the page.
-
-## How the site would be served
-
-GitHub Pages can host this branch later, without a workflow:
-
-1. In the repository settings, enable Pages from a branch.
-2. Choose the default branch and either the repository root or `/docs`.
-
-The current files are meant to be served from the **repository root**, because `index.html` sits at the top level. If Pages is later set to `/docs`, the HTML, CSS, and script files would need to move into `docs/` first. `docs/monetization.md` is a planning note and should stay unpublished as a guide page.
-
-This README does **not** enable GitHub Pages.
+A static first-trip guide for visitors to mainland China. It runs from the repository root on GitHub Pages, with no build step, framework, remote fonts, trackers, ads or API keys.
 
 ## Local preview
 
-From the repository root:
+Run `python3 -m http.server 8000` and open [the homepage](http://localhost:8000/). Compare [day](http://localhost:8000/?theme=light) and [night](http://localhost:8000/?theme=dark). Use the theme switch in the footer to change the palette. The browser remembers your choice on this device.
 
-```bash
-python3 -m http.server 8000
-```
+All articles, citations, navigation, FAQs and task labels are in HTML. JavaScript enhances them with search, a mobile menu, section highlighting, theme switching and a printable checklist. Search runs locally. Only the theme preference and checked task IDs are stored in the browser. Clearing site data removes both.
 
-Then open `http://127.0.0.1:8000/`.
+## Editing
 
-## Checks
+- Keep existing filenames and heading IDs stable. Other pages and search results link to them.
+- Edit guide text, source links and checked dates together. Keep unresolved claims marked as unverified. Update the matching JSON-LD when changing the heading, description, review date or citations.
+- Search entries live in `assets/search.js`. Press / or Ctrl/Cmd+K to test. Check direct links to 240-hour transit, Alipay fees, Amex, eSIMs and train tickets.
+- The homepage gallery opens on Pudong, Shanghai. Use the previous and next buttons, arrow keys with a control focused, or swipe horizontally to change scenes. The first image loads without JavaScript. For later slides, use `data-srcset` on each source and `data-src` on its image so `assets/gallery.js` can load it on demand.
+- Checklist boxes have stable IDs. Keep task counts in sync on the checklist and in the metadata if steps change. Change the storage version for incompatible changes.
+- Credit local images on `credits.html`. The Pudong and Li River illustrations, Shanghai social preview and four guide covers are AI-generated. The 35 Wikimedia Commons photographs retain the licenses listed on the credits page. Newsreader and Inter are bundled with their SIL Open Font License (OFL) files in `assets/fonts/`.
+- `_config.yml` excludes internal notes, verification scripts and this README from the GitHub Pages build. Exclusion does not make a public repository private.
 
-```bash
-./scripts/verify.sh
-```
+## Verify and publish
 
-The script checks that required files exist, that each HTML page has a viewport tag and a title, that internal links resolve, that every image file is stored locally with alt text and dimensions, and that every photograph is listed on `credits.html`.
+Run `./scripts/verify.sh` (Bash and Python 3) before publishing. Also run `node --check` on the JavaScript files if Node is available. Test navigation, the manual image carousel, search and checklist persistence on desktop and phone.
+
+Canonical, social and structured URLs use [the GitHub Pages project address](https://boringstackoverflow.github.io/china-travel-guide/). Update them together with `sitemap.xml` and the topic links in `llms.txt` and the verifier’s SITE value if the site moves. The sitemap lists only the seven public pages. Crawler access settings belong to the host root. A robots file in this project subdirectory cannot manage crawling for the host.
+
+After release, submit the sitemap in Search Console. Compare clicks, impressions and CTR by landing page and query over comparable time periods. This measures search clicks. Measuring the share of homepage visitors who open a guide would require separate analytics, which this project does not include.

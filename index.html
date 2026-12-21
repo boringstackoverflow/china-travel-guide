@@ -1,157 +1,827 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>China Travel Guide for Foreign Visitors</title>
-  <meta name="description" content="A free, practical guide for foreign visitors to China: apps, connectivity, visas, and paying with foreign cards.">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body data-page="home">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">China <span>Travel Guide</span></a>
-      <input class="nav-toggle" type="checkbox" id="nav-toggle">
-      <label class="nav-toggle-label" for="nav-toggle">Menu</label>
-      <nav class="site-nav" aria-label="Primary">
-          <ul>
-            <li><a href="index.html" data-nav="home" aria-current="page">Home</a></li>
-            <li><a href="apps.html" data-nav="apps">Apps</a></li>
-            <li><a href="online.html" data-nav="online">Get online</a></li>
-            <li><a href="visas.html" data-nav="visas">Visas</a></li>
-            <li><a href="payments.html" data-nav="payments">Payments</a></li>
-            <li><a href="checklist.html" data-nav="checklist">Checklist</a></li>
-          </ul>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero" aria-label="Shanghai skyline">
-    <img src="images/pudong-panorama.jpg" alt="Pudong skyline in Shanghai, with the Oriental Pearl Tower and Shanghai Tower across the Huangpu River" width="1800" height="900">
-    <div class="hero-inner">
-      <p class="eyebrow">Free guide for foreign visitors</p>
-      <h1>A practical first trip to China</h1>
-      <p class="lede">This free guide is for foreign visitors. It covers the apps to install, how to get online, entry rules, and how to pay with a foreign card. Facts about visas, cards, fees, and app requirements cite a source and the date it was checked.</p>
-      <p class="meta">Sources checked 20 December 2026. Rules change. Recheck official pages before you travel. This is general information, not legal advice.</p>
-      <p class="hero-credit">Photo: Pudong, Shanghai. King of Hearts, CC BY-SA 4.0. <a href="credits.html">Image credits</a></p>
-    </div>
-  </section>
-
-  <main id="main" class="wrap">
-    <div class="note prose">
-      <p>Start with <a href="checklist.html">the before-you-go checklist</a> if you already know the basics. If this is your first visit, read the five short sections below.</p>
-    </div>
-
-    <p class="section-kicker">Start here</p>
-    <div class="card-grid four">
-      <article class="card">
-        <img src="images/phone-charging.jpg" alt="Phone charging lockers with QR codes at Qianhaiwan Station in Shenzhen" width="1400" height="1050" loading="lazy">
-        <div class="card-body">
-          <h2><a href="apps.html">Apps to install</a></h2>
-          <p>Payments, maps, translation, ride-hailing, trains, and messaging. Notes on which services want a Chinese number or a foreign card.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>China Travel Guide for First-Time Visitors | Visas, Apps &amp; Money</title>
+    <meta
+      name="description"
+      content="Plan your first trip to mainland China. Check visa options, set up Alipay and WeChat, compare eSIMs and track your progress with a free travel checklist."
+    />
+    <meta name="robots" content="max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://boringstackoverflow.github.io/china-travel-guide/" />
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
+    <meta property="og:site_name" content="China Travel Guide" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://boringstackoverflow.github.io/china-travel-guide/" />
+    <meta property="og:title" content="China Travel Guide for First-Time Visitors | Visas, Apps &amp; Money" />
+    <meta
+      property="og:description"
+      content="Plan your first trip to mainland China. Check visa options, set up Alipay and WeChat, compare eSIMs and track your progress with a free travel checklist."
+    />
+    <meta
+      property="og:image"
+      content="https://boringstackoverflow.github.io/china-travel-guide/assets/shanghai-share.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Illustration of Shanghai at dusk, with the towers of Pudong reflected in the Huangpu River"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader.woff2" crossorigin />
+    <script src="assets/theme.js"></script>
+    <script defer src="assets/search.js"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="assets/guide.js"></script>
+    <script defer src="assets/gallery.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://boringstackoverflow.github.io/china-travel-guide/#website",
+            "name": "China Travel Guide",
+            "url": "https://boringstackoverflow.github.io/china-travel-guide/",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://boringstackoverflow.github.io/china-travel-guide/#webpage",
+            "url": "https://boringstackoverflow.github.io/china-travel-guide/",
+            "name": "China Travel Guide for First-Time Visitors | Visas, Apps & Money",
+            "description": "Plan your first trip to mainland China. Check visa options, set up Alipay and WeChat, compare eSIMs and track your progress with a free travel checklist.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://boringstackoverflow.github.io/china-travel-guide/#website"
+            },
+            "image": "https://boringstackoverflow.github.io/china-travel-guide/assets/shanghai-share.jpg",
+            "lastReviewed": "2026-12-20",
+            "citation": [
+              "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html",
+              "https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU",
+              "https://en.nia.gov.cn/n147418/n147463/c243408/content.html"
+            ],
+            "mainEntity": {
+              "@type": "ItemList",
+              "name": "Essential guides",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Entry & visas",
+                  "url": "https://boringstackoverflow.github.io/china-travel-guide/visas.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Essential apps",
+                  "url": "https://boringstackoverflow.github.io/china-travel-guide/apps.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Getting online",
+                  "url": "https://boringstackoverflow.github.io/china-travel-guide/online.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Payments",
+                  "url": "https://boringstackoverflow.github.io/china-travel-guide/payments.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body data-page="index">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="wrap nav-row">
+        <a href="./" class="brand">China Travel Guide</a>
+        <nav id="primary" aria-label="Main">
+          <a href="visas.html">Visas</a>
+          <a href="apps.html">Apps</a>
+          <a href="online.html">Internet</a>
+          <a href="payments.html">Payments</a>
+          <a class="button" href="checklist.html"
+            ><svg
+              class="icon clipboard"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="8" y="2" width="8" height="4" rx="1.5" />
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              /></svg
+            >Trip checklist</a
+          >
+        </nav>
+        <div class="actions">
+          <button
+            class="icon-link"
+            id="open-search"
+            hidden
+            aria-label="Search the guide"
+            aria-haspopup="dialog"
+            title="Search the guide (/)"
+          >
+            <svg
+              class="icon find"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          </button>
+          <a class="button" href="checklist.html"
+            ><svg
+              class="icon clipboard"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="8" y="2" width="8" height="4" rx="1.5" />
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              /></svg
+            >Trip checklist</a
+          >
+          <button
+            class="icon-link"
+            id="menu"
+            hidden
+            aria-expanded="false"
+            aria-controls="primary"
+            aria-label="Menu"
+          >
+            <svg
+              class="icon menu"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 5h20M2 12h20M2 19h20" /></svg
+            ><svg
+              class="icon close"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M19 5 5 19" />
+            </svg>
+          </button>
         </div>
-      </article>
-      <article class="card">
-        <img src="images/beijing-airport-t3.jpg" alt="Terminal 3 at Beijing Capital International Airport" width="1400" height="934" loading="lazy">
-        <div class="card-body">
-          <h2><a href="online.html">Get online</a></h2>
-          <p>Travel eSIM, local SIM, roaming, and hotel Wi-Fi. Legal caveats on VPNs, with no instructions for breaking Chinese law.</p>
+      </div>
+    </header>
+    <dialog id="search-dialog" aria-labelledby="search-title">
+      <div class="section-head">
+        <h2 id="search-title">Search the guide</h2>
+        <button id="close-search" class="icon-link" aria-label="Close search">
+          <svg
+            class="icon close"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <form role="search">
+        <div class="search-field">
+          <svg
+            class="icon find"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="10.5" cy="10.5" r="7.5" />
+            <path d="m16 16 5 5" />
+          </svg>
+          <input
+            id="search"
+            type="search"
+            aria-label="Search the guide"
+            placeholder="Try Alipay, eSIMs or visas"
+            autocomplete="off"
+            enterkeyhint="search"
+            maxlength="140"
+            aria-controls="matches"
+            autofocus
+          />
+          <button type="submit" aria-label="Search">
+            <svg
+              class="icon arrow"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
         </div>
-      </article>
-      <article class="card">
-        <img src="images/great-wall.jpg" alt="The Mutianyu section of the Great Wall of China on a clear day" width="1400" height="934" loading="lazy">
-        <div class="card-body">
-          <h2><a href="visas.html">Entry and visas</a></h2>
-          <p>Visa-free entry, visa-free transit, Hainan, and when you still need a visa. Official lists and the date they were checked.</p>
+        <div class="search-results">
+          <p id="search-status" role="status"></p>
+          <ul id="matches"></ul>
         </div>
-      </article>
-      <article class="card">
-        <img src="images/qr-pay.jpg" alt="A cafe sign asking customers to pay by scanning WeChat or Alipay QR codes" width="1400" height="810" loading="lazy">
-        <div class="card-body">
-          <h2><a href="payments.html">Daily payments</a></h2>
-          <p>Linking Visa, Mastercard, and American Express in Alipay and WeChat Pay, plus cash, fees, limits, and common failures.</p>
+      </form>
+    </dialog>
+    <main id="main">
+      <section aria-labelledby="hero-title" class="hero" data-carousel>
+        <div class="scenes" aria-hidden="true">
+          <picture class="active" data-place="Pudong, Shanghai">
+            <source media="(max-width: 760px)" srcset="assets/pudong-small.webp" />
+            <img
+              src="assets/pudong.webp"
+              width="2060"
+              height="763"
+              fetchpriority="high"
+              alt="Shanghai’s skyline reflected in the Huangpu River at sunset"
+            />
+          </picture>
+          <picture data-place="Li River, Guangxi">
+            <source media="(max-width: 760px)" data-srcset="assets/li-river-small.webp" />
+            <img
+              data-src="assets/li-river.webp"
+              width="2060"
+              height="763"
+              alt="A boat beneath the limestone peaks on the Li River at sunrise"
+            />
+          </picture>
+          <picture data-place="Forbidden City, Beijing">
+            <img
+              data-src="images/palace.jpg"
+              width="1280"
+              height="658"
+              alt="Palace of Heavenly Purity in the Forbidden City"
+            />
+          </picture>
+          <picture data-place="West Lake, Hangzhou">
+            <img data-src="images/west-lake.jpg" width="1400" height="934" alt="West Lake in Hangzhou" />
+          </picture>
         </div>
-      </article>
-    </div>
-
-    <p class="section-kicker">Places you may pass through</p>
-    <h2>Cities, stations, and streets</h2>
-    <div class="gallery three">
-      <figure>
-        <img src="images/forbidden-city.jpg" alt="The Forbidden City in Beijing seen from Coal Hill" width="1400" height="700" loading="lazy">
-        <figcaption>Forbidden City, Beijing. <a href="credits.html#forbidden-city">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/west-lake.jpg" alt="West Lake and the Hangzhou skyline" width="1400" height="934" loading="lazy">
-        <figcaption>West Lake, Hangzhou. <a href="credits.html#west-lake">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/xian-walls.jpg" alt="The historic city walls of Xi'an" width="1400" height="1050" loading="lazy">
-        <figcaption>City walls, Xi’an. <a href="credits.html#xian-walls">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/beijing-south-station.jpg" alt="North square of Beijing South Railway Station" width="1400" height="934" loading="lazy">
-        <figcaption>Beijing South Railway Station. <a href="credits.html#beijing-south-station">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/nanjing-road.jpg" alt="Nanjing Road pedestrian street in Shanghai at night" width="1400" height="934" loading="lazy">
-        <figcaption>Nanjing Road, Shanghai. <a href="credits.html#nanjing-road">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/beijing-hutong.jpg" alt="A hutong lane in Beijing" width="1400" height="788" loading="lazy">
-        <figcaption>Hutong street, Beijing. <a href="credits.html#beijing-hutong">Credit</a></figcaption>
-      </figure>
-    </div>
-
-    <p class="section-kicker">On the table</p>
-    <h2>Food you will see on a first trip</h2>
-    <div class="gallery three">
-      <figure>
-        <img src="images/xiaolongbao.jpg" alt="Steamed xiaolongbao dumplings in a bamboo basket in Shanghai" width="1280" height="960" loading="lazy">
-        <figcaption>Xiaolongbao in Shanghai. <a href="credits.html#xiaolongbao">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/peking-duck.jpg" alt="Peking duck served in Beijing" width="1400" height="1052" loading="lazy">
-        <figcaption>Peking duck, Beijing. <a href="credits.html#peking-duck">Credit</a></figcaption>
-      </figure>
-      <figure>
-        <img src="images/shenzhen-food-stall.jpg" alt="A sidewalk food stall at night on Dongxiao Road in Shenzhen" width="1400" height="1050" loading="lazy">
-        <figcaption>Street food stall, Shenzhen. <a href="credits.html#shenzhen-food-stall">Credit</a></figcaption>
-      </figure>
-    </div>
-
-    <div class="prose">
-      <h2>How to use this guide</h2>
-      <ul class="plain">
-        <li>Each factual claim about visas, card linking, fees, or app requirements points to a source.</li>
-        <li>If a point could not be confirmed from a source fetched on 20 December 2026, it is marked <strong>Unverified</strong>.</li>
-        <li>Hong Kong and Macao have separate entry and internet rules. This guide is about mainland China.</li>
-      </ul>
-
-      <h2>Three things that trip people up</h2>
-      <ol class="plain">
-        <li>Many everyday payments in China are QR codes. A foreign card in your pocket is often not enough at small shops.<sup><a href="#src-beijing-pay">1</a></sup></li>
-        <li>Google, YouTube, Facebook, Instagram, and WhatsApp are not directly accessible on mainland networks, according to China’s tourism ministry.<sup><a href="#src-travelchina">2</a></sup></li>
-        <li>Visa-free rules depend on your passport, the purpose of the trip, and sometimes the city or province you enter.<sup><a href="#src-nia-unilateral">3</a></sup></li>
-      </ol>
-    </div>
-
-    <section class="sources" aria-labelledby="sources-heading">
-      <h2 id="sources-heading">Sources on this page</h2>
-      <ol>
-        <li id="src-beijing-pay"><a href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html">Beijing municipal government: Payment Services</a>. Checked 20 December 2026.</li>
-        <li id="src-travelchina"><a href="https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU">Travel China (Ministry of Culture and Tourism): SIM Cards &amp; Networks</a>. Checked 20 December 2026.</li>
-        <li id="src-nia-unilateral"><a href="https://en.nia.gov.cn/n147418/n147463/c243408/content.html">National Immigration Administration: Q&amp;A on Unilateral Visa-Free Policy</a>. Checked 20 December 2026.</li>
-      </ol>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>Free guide for foreign visitors. No ads, no tracking scripts, no payments on this site.</p>
-      <p><a href="checklist.html">Before-you-go checklist</a> · <a href="visas.html">Visa basics</a> · <a href="credits.html">Image credits</a></p>
-    </div>
-  </footer>
-</body>
+        <div class="wrap">
+          <div class="intro">
+            <h1 id="hero-title">
+              Your first trip<br />
+              to <em>China.</em>
+            </h1>
+            <p>Visas, apps, internet and payments, all in one place.</p>
+            <a class="explore" href="#guides"
+              >Explore the guides
+              <svg
+                class="icon arrow"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+          <div class="scene-footer">
+            <span class="place"
+              ><svg
+                class="icon pin"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /></svg
+              ><span data-location>Pudong, Shanghai</span></span
+            >
+            <div class="slide-controls" hidden role="group" aria-label="Change scenery">
+              <span data-count>01 / 04</span>
+              <button type="button" aria-label="Previous scene" data-prev>
+                <svg
+                  class="icon arrow"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 12H3m7-7-7 7 7 7" />
+                </svg>
+              </button>
+              <button type="button" aria-label="Next scene" data-next>
+                <svg
+                  class="icon arrow"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap essentials" id="guides" aria-labelledby="guides-heading">
+        <div class="section-head">
+          <h2 id="guides-heading">Essential guides</h2>
+          <a class="stamp" href="#sources-heading"
+            ><span>Sources checked <time datetime="2026-12-20">Dec 20, 2026</time></span></a
+          >
+        </div>
+        <div class="guide-grid">
+          <a class="guide-card" href="visas.html">
+            <img
+              alt="Red walls and golden roofs in Beijing’s Forbidden City"
+              aria-hidden="true"
+              src="assets/cover-visas.webp"
+              width="619"
+              height="619"
+              decoding="async"
+            />
+            <span aria-hidden="true">01</span>
+            <h3>
+              Entry &amp; visas
+              <svg
+                class="icon diagonal"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </h3> </a
+          ><a class="guide-card" href="apps.html">
+            <img
+              alt="Neon signs along Nanjing Road in Shanghai"
+              aria-hidden="true"
+              src="assets/cover-apps.webp"
+              width="619"
+              height="619"
+              decoding="async"
+            />
+            <span aria-hidden="true">02</span>
+            <h3>
+              Essential apps
+              <svg
+                class="icon diagonal"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </h3> </a
+          ><a class="guide-card" href="online.html">
+            <img
+              alt="Shanghai’s Oriental Pearl Tower at twilight"
+              aria-hidden="true"
+              src="assets/cover-internet.webp"
+              width="619"
+              height="619"
+              decoding="async"
+            />
+            <span aria-hidden="true">03</span>
+            <h3>
+              Getting online
+              <svg
+                class="icon diagonal"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </h3> </a
+          ><a class="guide-card" href="payments.html">
+            <img
+              alt="Steaming soup dumplings in a bamboo basket"
+              aria-hidden="true"
+              src="assets/cover-payments.webp"
+              width="619"
+              height="619"
+              decoding="async"
+            />
+            <span aria-hidden="true">04</span>
+            <h3>
+              Payments
+              <svg
+                class="icon diagonal"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </h3>
+          </a>
+        </div>
+      </section>
+      <section class="wrap faq" id="questions">
+        <figure>
+          <img
+            alt="Sunset over the Bund waterfront in Shanghai"
+            height="788"
+            loading="lazy"
+            src="images/bund-sunset.jpg"
+            width="1400"
+          />
+          <figcaption>The Bund, Shanghai. <a href="credits.html#bund-sunset">Photo credit</a></figcaption>
+        </figure>
+        <div>
+          <h2>Common questions</h2>
+          <details open="">
+            <summary>
+              Do I need a visa to visit China?<svg
+                aria-hidden="true"
+                class="icon down"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="m5 9 7 7 7-7"></path>
+              </svg>
+            </summary>
+            <p>
+              Your passport, trip purpose and route determine which rules apply. Check visa-free entry and
+              transit separately. Confirm eligibility with the Chinese embassy or consulate before booking.<sup
+                ><a aria-label="Source 3" href="#src-nia-unilateral">[3]</a></sup
+              >
+            </p>
+            <a class="inline-link" href="visas.html"
+              >Compare entry options
+              <svg
+                aria-hidden="true"
+                class="icon arrow"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg
+            ></a>
+          </details>
+          <details>
+            <summary>
+              Will Google Maps and WhatsApp work in China?<svg
+                aria-hidden="true"
+                class="icon down"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="m5 9 7 7 7-7"></path>
+              </svg>
+            </summary>
+            <p>
+              On mainland networks, Google services and WhatsApp are typically blocked. Install a local map app
+              and WeChat before leaving home, and save your hotel address offline.<sup
+                ><a aria-label="Source 2" href="#src-travelchina">[2]</a></sup
+              >
+            </p>
+            <a class="inline-link" href="online.html#blocked"
+              >Check internet access
+              <svg
+                aria-hidden="true"
+                class="icon arrow"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg
+            ></a>
+          </details>
+          <details>
+            <summary>
+              Can I pay with a foreign bank card?<svg
+                aria-hidden="true"
+                class="icon down"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="m5 9 7 7 7-7"></path>
+              </svg>
+            </summary>
+            <p>
+              Many larger shops accept Visa and Mastercard, but smaller vendors may prefer QR payments. Link an
+              eligible card to Alipay or WeChat Pay before you go, and carry some RMB cash.<sup
+                ><a aria-label="Source 1" href="#src-beijing-pay">[1]</a></sup
+              >
+            </p>
+            <a class="inline-link" href="payments.html#alipay"
+              >Set up mobile payments
+              <svg
+                aria-hidden="true"
+                class="icon arrow"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg
+            ></a>
+          </details>
+          <details>
+            <summary>
+              Which apps should I install first?<svg
+                aria-hidden="true"
+                class="icon down"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="m5 9 7 7 7-7"></path>
+              </svg>
+            </summary>
+            <p>
+              Start with Alipay and WeChat. Add AMap for directions, DiDi for rides and an offline translation
+              app. For train travel, set up China Railway 12306 early.
+            </p>
+            <a class="inline-link" href="apps.html#cheat-sheet"
+              >Compare app requirements
+              <svg
+                aria-hidden="true"
+                class="icon arrow"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7"></path></svg
+            ></a>
+          </details>
+        </div>
+      </section>
+      <section class="planner">
+        <div class="wrap">
+          <div>
+            <h2>Before you fly</h2>
+            <div class="summary-meter" hidden>
+              <progress aria-hidden="true" max="16" value="0"></progress>
+              <span id="count">0 of 16 complete</span>
+            </div>
+          </div>
+          <p>
+            Check off your documents, phone setup and payment backups. Save your progress on this device or
+            print a copy.
+          </p>
+          <a class="button" href="checklist.html"
+            ><svg
+              aria-hidden="true"
+              class="icon clipboard"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <rect height="4" rx="1.5" width="8" x="8" y="2"></rect>
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              ></path></svg
+            >Open trip checklist
+            <svg
+              aria-hidden="true"
+              class="icon arrow"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7"></path></svg
+          ></a>
+        </div>
+      </section>
+      <div class="wrap">
+        <section aria-labelledby="sources-heading" class="sources">
+          <h2 id="sources-heading">Sources on this page</h2>
+          <ol>
+            <li id="src-beijing-pay">
+              <a
+                href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html"
+                rel="external"
+                >Beijing municipal government: Payment Services</a
+              >. Checked 20 December 2026.
+            </li>
+            <li id="src-travelchina">
+              <a href="https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU" rel="external"
+                >Travel China (Ministry of Culture and Tourism): SIM Cards &amp; Networks</a
+              >. Checked 20 December 2026.
+            </li>
+            <li id="src-nia-unilateral">
+              <a href="https://en.nia.gov.cn/n147418/n147463/c243408/content.html" rel="external"
+                >National Immigration Administration: Q&amp;A on Unilateral Visa-Free Policy</a
+              >. Checked 20 December 2026.
+            </li>
+          </ol>
+        </section>
+        <p class="fine">
+          This guide covers mainland China. Hong Kong and Macao have separate rules. Information marked
+          “Unverified” needs confirmation. Check current requirements with official sources before travel.
+        </p>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-row">
+          <a href="./" class="brand">China Travel Guide</a>
+          <nav aria-label="Footer">
+            <a href="visas.html">Visas</a>
+            <a href="apps.html">Apps</a>
+            <a href="online.html">Internet</a>
+            <a href="payments.html">Payments</a>
+            <a href="checklist.html">Trip checklist</a>
+            <a href="credits.html">Image credits</a>
+            <button
+              class="icon-link"
+              id="theme"
+              hidden
+              aria-label="Switch to dark mode"
+              title="Switch to dark mode"
+            >
+              <svg
+                class="icon moon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20.8 13.1A9 9 0 0 1 10.9 3.2a9 9 0 1 0 9.9 9.9Z" /></svg
+              ><svg
+                class="icon sun"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+                />
+              </svg>
+            </button>
+          </nav>
+        </div>
+        <p>
+          Free guides for visitors to mainland China. No ads or tracking. Check official sources before you
+          travel.
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
