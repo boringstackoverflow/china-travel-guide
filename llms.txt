@@ -1,0 +1,28 @@
+# China Travel Guide
+
+> A practical guide for visitors to mainland China. The articles include dated sources and note which details remain unverified. Check official sources for rules that depend on a travel date, itinerary or passport.
+
+## Entry
+
+- [Visa-free entry and passport requirements](https://boringstackoverflow.github.io/china-travel-guide/visas.html#visa-free)
+- [24-hour and 240-hour transit](https://boringstackoverflow.github.io/china-travel-guide/visas.html#transit)
+- [Applying for a visa](https://boringstackoverflow.github.io/china-travel-guide/visas.html#apply)
+
+## Phone setup
+
+- [Apps for maps, translation, rides and rail](https://boringstackoverflow.github.io/china-travel-guide/apps.html)
+- [Phone number and card requirements by app](https://boringstackoverflow.github.io/china-travel-guide/apps.html#cheat-sheet)
+- [Travel eSIM, local SIM, roaming and Wi-Fi](https://boringstackoverflow.github.io/china-travel-guide/online.html#compare)
+- [Blocked services on mainland networks](https://boringstackoverflow.github.io/china-travel-guide/online.html#blocked)
+
+## Paying for purchases
+
+- [Alipay and foreign cards](https://boringstackoverflow.github.io/china-travel-guide/payments.html#alipay)
+- [WeChat Pay and foreign cards](https://boringstackoverflow.github.io/china-travel-guide/payments.html#wechat-pay)
+- [Fees and account limits](https://boringstackoverflow.github.io/china-travel-guide/payments.html#fees)
+- [Cash and ATMs](https://boringstackoverflow.github.io/china-travel-guide/payments.html#cash)
+
+## Planning
+
+- [Trip checklist](https://boringstackoverflow.github.io/china-travel-guide/checklist.html)
+- [Common questions and guide index](https://boringstackoverflow.github.io/china-travel-guide/)
