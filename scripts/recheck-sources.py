@@ -27,7 +27,6 @@ import io
 import re
 import ssl
 import sys
-import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -131,17 +130,10 @@ def fetch(url: str) -> tuple[bytes, str]:
             "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
         },
     )
+    # Keep certificate and hostname checks on. A TLS failure is a failed fetch.
     context = ssl.create_default_context()
-    try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT, context=context) as response:
-            return response.read(), response.headers.get("Content-Type", "")
-    except urllib.error.URLError as exc:
-        reason = str(getattr(exc, "reason", exc))
-        if "SSL" not in reason and "CERTIFICATE" not in reason.upper():
-            raise
-        insecure = ssl._create_unverified_context()
-        with urllib.request.urlopen(request, timeout=TIMEOUT, context=insecure) as response:
-            return response.read(), response.headers.get("Content-Type", "")
+    with urllib.request.urlopen(request, timeout=TIMEOUT, context=context) as response:
+        return response.read(), response.headers.get("Content-Type", "")
 
 
 def load_register() -> list[dict]:
