@@ -862,6 +862,13 @@ details .inline-link {
   margin: 0.9rem 0 1.6rem;
   max-width: 50ch;
 }
+.article-intro .stamp-note {
+  font-size: 0.96rem;
+  line-height: 1.5;
+  margin: 0.75rem 0 0;
+  max-width: 52ch;
+  text-wrap: pretty;
+}
 .article-intro .cover {
   aspect-ratio: 1.95;
   min-height: 260px;
