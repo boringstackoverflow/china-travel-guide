@@ -118,6 +118,7 @@ zh_files = [
 ]
 html_files = english_files + zh_files
 guide_pages = [name for name in english_files if name != "credits.html"]
+cited_by_page = {name: set() for name in html_files}
 
 credits_text = (root / "credits.html").read_text(encoding="utf-8")
 used_images = set()
@@ -244,6 +245,7 @@ for name in html_files:
             if href.startswith(("http://", "https://")):
                 clean = href.replace("&amp;", "&")
                 if name != "credits.html" and "wikimedia.org" not in clean and "creativecommons.org" not in clean:
+                    cited_by_page[name].add(clean)
                     if clean not in register_by_url:
                         errors.append(f"{name}: cited URL missing from docs/sources.yml: {clean}")
                     else:
@@ -289,6 +291,15 @@ for filename in sorted(disk_images):
     if not block_ok:
         errors.append("credits.html is missing author, license, or source labels")
         break
+
+# pages must list only HTML files that actually cite the URL.
+for entry in sources:
+    url = entry.get("url")
+    for page in entry.get("pages") or []:
+        if page not in cited_by_page:
+            errors.append(f"docs/sources.yml pages list names unknown file {page} for {entry.get('id')}")
+        elif url not in cited_by_page[page]:
+            errors.append(f"docs/sources.yml pages list includes {page}, but that file does not cite {url}")
 
 for name, needle in must_verify_needles:
     text = (root / name).read_text(encoding="utf-8")

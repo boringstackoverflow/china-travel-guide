@@ -785,7 +785,6 @@ sources:
   publisher: NIA
   pages:
   - zh/entry.html
-  - zh/checklist.html
   last_checked: '2026-12-21'
   key_sentence: 本指南适用于港澳居民申请港澳居民来往内地通行证
   status: ok
@@ -800,7 +799,6 @@ sources:
   publisher: NIA
   pages:
   - zh/entry.html
-  - zh/checklist.html
   last_checked: '2026-12-21'
   key_sentence: 居住在台湾地区的中国公民
   status: ok
