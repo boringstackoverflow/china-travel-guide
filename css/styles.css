@@ -200,8 +200,8 @@ input:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(12, 22, 26, 0.72) 0%, rgba(12, 22, 26, 0.28) 62%, rgba(12, 22, 26, 0.18) 100%),
-    linear-gradient(180deg, rgba(12, 22, 26, 0.12) 0%, rgba(12, 22, 26, 0.7) 100%);
+    linear-gradient(90deg, rgba(8, 14, 18, 0.8) 0%, rgba(8, 14, 18, 0.52) 55%, rgba(8, 14, 18, 0.28) 100%),
+    linear-gradient(180deg, rgba(8, 14, 18, 0.28) 0%, rgba(8, 14, 18, 0.64) 100%);
 }
 
 .hero-inner {
@@ -217,7 +217,7 @@ input:focus-visible {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #f0c36a;
+  color: #fff6dc;
 }
 
 .hero h1,
@@ -278,8 +278,8 @@ input:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(12, 22, 26, 0.82) 0%, rgba(12, 22, 26, 0.42) 58%, rgba(12, 22, 26, 0.28) 100%),
-    linear-gradient(180deg, rgba(12, 22, 26, 0.18), rgba(12, 22, 26, 0.72));
+    linear-gradient(90deg, rgba(8, 14, 18, 0.82) 0%, rgba(8, 14, 18, 0.55) 58%, rgba(8, 14, 18, 0.32) 100%),
+    linear-gradient(180deg, rgba(8, 14, 18, 0.3), rgba(8, 14, 18, 0.66));
 }
 
 .page-banner-inner {
@@ -640,6 +640,13 @@ th {
 
   .page-banner {
     min-height: 18rem;
+  }
+
+  .hero::after,
+  .page-banner::after {
+    background:
+      linear-gradient(180deg, rgba(8, 14, 18, 0.48) 0%, rgba(8, 14, 18, 0.74) 100%),
+      linear-gradient(90deg, rgba(8, 14, 18, 0.58), rgba(8, 14, 18, 0.46));
   }
 }
 
