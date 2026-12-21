@@ -17,6 +17,15 @@
   font-weight: 100 900;
   font-display: swap;
 }
+html[lang='zh-Hans'] {
+  --serif: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei',
+    Newsreader, Georgia, serif;
+  --display: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', Inter,
+    Arial, sans-serif;
+}
+html[lang='zh-Hans'] :target {
+  scroll-margin-top: 5.5rem;
+}
 :root {
   --ink: #101514;
   --body: #263232;
@@ -977,9 +986,34 @@ sup a:hover {
 }
 .reading .gallery figure {
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
+.gallery img,
 .reading .gallery figure img {
+  height: auto;
   aspect-ratio: 1.5;
+}
+.reading-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+.reading-split figure {
+  margin: 0;
+}
+.reading-split img {
+  width: 100%;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+@media (max-width: 760px) {
+  .reading-split {
+    grid-template-columns: 1fr;
+  }
 }
 .table-wrap {
   border: 1px solid var(--rule);

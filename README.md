@@ -1,6 +1,6 @@
 # China Travel Guide
 
-A static first-trip guide for visitors to mainland China. It runs from the repository root on GitHub Pages, with no build step, framework, remote fonts, trackers, ads or API keys.
+A static first-trip guide for visitors to mainland China, with a Simplified Chinese 回国 section for people returning to the mainland. It runs from the repository root on GitHub Pages, with no build step, framework, remote fonts, trackers, ads or API keys.
 
 ## Local preview
 
@@ -16,11 +16,12 @@ All articles, citations, navigation, FAQs and task labels are in HTML. JavaScrip
 - The homepage gallery opens on Pudong, Shanghai. Use the previous and next buttons, arrow keys with a control focused, or swipe horizontally to change scenes. The first image loads without JavaScript. For later slides, use `data-srcset` on each source and `data-src` on its image so `assets/gallery.js` can load it on demand.
 - Checklist boxes have stable IDs. Keep task counts in sync on the checklist and in the metadata if steps change. Change the storage version for incompatible changes.
 - Credit local images on `credits.html`. The Pudong and Li River illustrations, Shanghai social preview and four guide covers are AI-generated. The 35 Wikimedia Commons photographs retain the licenses listed on the credits page. Newsreader and Inter are bundled with their SIL Open Font License (OFL) files in `assets/fonts/`.
+- The 回国 pages live under `zh/`. English pages link there from the header and footer. Keep unsourced returnee claims marked 未核实. `docs/sources.yml` is an internal source register and is not a site page.
 - `_config.yml` excludes internal notes, verification scripts and this README from the GitHub Pages build. Exclusion does not make a public repository private.
 
 ## Verify and publish
 
-Run `./scripts/verify.sh` (Bash and Python 3) before publishing. Also run `node --check` on the JavaScript files if Node is available. Test navigation, the manual image carousel, search and checklist persistence on desktop and phone.
+Run `./scripts/verify.sh` (Bash and Python 3) before publishing. The script runs the redesign SEO checks and the source-register and Chinese-page checks. Also run `node --check` on the JavaScript files if Node is available. Test navigation, the manual image carousel, search and checklist persistence on desktop and phone. Recheck registered sources locally with `python3 scripts/recheck-sources.py`.
 
 Canonical, social and structured URLs use [the GitHub Pages project address](https://boringstackoverflow.github.io/china-travel-guide/). Update them together with `sitemap.xml` and the topic links in `llms.txt` and the verifier’s SITE value if the site moves. The sitemap lists only the seven public pages. Crawler access settings belong to the host root. A robots file in this project subdirectory cannot manage crawling for the host.
 

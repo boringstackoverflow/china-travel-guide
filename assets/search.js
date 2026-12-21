@@ -165,7 +165,8 @@
     for (const [path, title] of results) {
       const [page, id] = path.split('#');
       const link = document.createElement('a');
-      link.href = page + '.html' + (id ? '#' + id : '');
+      const root = /(?:^|\/)zh(?:\/|$)/.test(location.pathname) ? '../' : '';
+      link.href = root + page + '.html' + (id ? '#' + id : '');
       const label = document.createElement('span');
       label.textContent = title;
       const section = document.createElement('small');

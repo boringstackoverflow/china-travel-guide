@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>支付 | 回国指南</title>
+    <meta name="description" content="按 B1、B2、B3 说明返回中国内地时的支付准备。没有来源的步骤标为未核实。" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/newsreader.woff2" crossorigin />
+    <script src="../assets/theme.js"></script>
+    <script defer src="../assets/search.js"></script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script defer src="../assets/guide.js"></script>
+  </head>
+  <body data-page="zh-payments">
+    <a class="skip" href="#main">跳到正文</a>
+    <header class="site-header" id="top">
+      <div class="wrap nav-row">
+        <a href="index.html" class="brand">回国指南</a>
+        <nav id="primary" aria-label="主导航">
+          <a href="index.html">回国</a>
+          <a href="entry.html">入境证件</a>
+          <a href="payments.html" aria-current="page">支付</a>
+          <a href="apps.html">应用与火车</a>
+          <a href="online.html">通讯</a>
+          <a href="../index.html">英文指南</a>
+          <a class="button" href="checklist.html"
+            ><svg
+              class="icon clipboard"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="8" y="2" width="8" height="4" rx="1.5" />
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              /></svg>检查清单</a
+          >
+        </nav>
+        <div class="actions">
+          <button
+            class="icon-link"
+            id="open-search"
+            hidden
+            aria-label="搜索英文指南"
+            aria-haspopup="dialog"
+            title="搜索英文指南 (/)"
+          >
+            <svg
+              class="icon find"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          </button>
+          <a class="button" href="checklist.html"
+            ><svg
+              class="icon clipboard"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="8" y="2" width="8" height="4" rx="1.5" />
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              /></svg>检查清单</a
+          >
+          <button
+            class="icon-link"
+            id="menu"
+            hidden
+            aria-expanded="false"
+            aria-controls="primary"
+            aria-label="菜单"
+          >
+            <svg
+              class="icon menu"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 5h20M2 12h20M2 19h20" /></svg
+            ><svg
+              class="icon close"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M19 5 5 19" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog id="search-dialog" aria-labelledby="search-title">
+      <div class="section-head">
+        <h2 id="search-title">搜索英文指南</h2>
+        <button id="close-search" class="icon-link" aria-label="关闭搜索">
+          <svg
+            class="icon close"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <form role="search">
+        <div class="search-field">
+          <svg
+              class="icon find"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          <input
+            id="search"
+            type="search"
+            aria-label="搜索英文指南"
+            placeholder="可搜索签证、支付宝或 eSIM"
+            autocomplete="off"
+            enterkeyhint="search"
+            maxlength="140"
+            aria-controls="matches"
+            autofocus
+          />
+          <button type="submit" aria-label="搜索">
+            <svg
+              class="icon arrow"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+        <div class="search-results">
+          <p id="search-status" role="status"></p>
+          <ul id="matches"></ul>
+        </div>
+      </form>
+    </dialog>
+    <main class="wrap interior" id="main">
+      <article id="article">
+        <header class="article-intro">
+          <div>
+            <nav aria-label="面包屑" class="crumbs">
+              <a href="index.html">回国</a><span aria-hidden="true">/</span><span aria-current="page">支付</span>
+            </nav>
+            <h1>支付</h1>
+            <p>
+              先确认自己是 B1、B2 还是 B3。三类人的支付准备不同。没有官方或平台来源的步骤，本页标为未核实。
+            </p>
+            <a class="stamp" href="#sources-heading"
+              ><svg
+                aria-hidden="true"
+                class="icon badge"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path
+                  d="m12 1 3 2 3.6.2 1.3 3.5 2.4 2.5-.8 3.5.2 3.5-3.1 1.8-2 3.1-3.6-.1L10 22l-2.7-2.4-3.4-1L3 15l-1.7-3.1 1.8-3 .8-3.6 3.4-1L9.7 2zM8 12l2.7 2.8L16 9.2"
+                ></path></svg><span>来源核查日期 <time datetime="2026-12-21">2026年12月21日</time></span></a
+            >
+          </div>
+          <a
+            aria-label="照片来源：夜晚上海南京路步行街上的行人"
+            class="cover"
+            href="../credits.html#nanjing-road"
+            ><img
+              alt="夜晚上海南京路步行街上的行人"
+              height="934"
+              src="../images/nanjing-road.jpg"
+              width="1400"
+          /></a>
+        </header>
+        <div class="columns">
+          <nav aria-label="本页目录" class="toc">
+            <h2>本页目录</h2>
+            <div>
+              <a href="#b1">B1</a>
+              <a href="#b2">B2</a>
+              <a href="#b3">B3</a>
+              <a href="#family">亲友代付</a>
+              <a href="#cash">现金备用</a>
+              <a href="#sources-heading">本页来源</a>
+            </div>
+          </nav>
+          <div class="reading">
+<div class="reading-split">
+      <div>
+        <h2 id="b1">B1. 仍保留中国银行账户和境内安排的读者</h2>
+        <p>微信支付用户手册写明：境内银行卡指大陆发卡行发行的银行卡；微信支付支持绑定账户实名者本人的银行卡。添加路径为【我】→【服务】→【钱包】→【银行卡】→【添加银行卡】。<sup><a href="#src-wechat-domestic">1</a></sup></p>
+        <p>WeChat 帮助中心写明，开通大陆钱包时点选「我」&gt;「支付与服务」&gt;「钱包」，再按页面填写身份信息并绑定银行卡。<sup><a href="#src-wechat-wallet">2</a></sup></p>
+        <p class="unverified"><strong>未核实:</strong> 支付宝境内钱包的完整开通步骤、是否必须使用+86号码，以及页面截图级操作。本次核查没有找到可引用的支付宝官方逐步说明来覆盖 B1 读者。</p>
+        <p class="unverified"><strong>未核实:</strong> 境外发行的银行卡，或外国手机号，是否能让 B1 读者完成国内钱包设置和支付。本页不把外国访客绑卡规则套到 B1 读者身上。</p>
+      </div>
+      <figure>
+        <img src="../images/qr-pay.jpg" alt="咖啡馆柜台上的微信和支付宝收款码" width="1400" height="810" loading="lazy">
+        <figcaption>日常扫码支付。不要扫描这张照片里的码。<a href="../credits.html#qr-pay">来源</a></figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <h2 id="b2">B2. 已加入外国国籍、现持外国护照的读者</h2>
+      <p>外国访客绑卡、费用和现金说明仍在英文 <a href="../payments.html">支付页</a>。那一页保留2026年12月20日的核查日期。本页不改写英文正文。</p>
+      <p class="unverified"><strong>未核实:</strong> “B2 的支付安排与外国访客相同。”现有英文支付来源写的是外国访客或境外卡，没有写出 B2 读者一律适用同一套规则。</p>
+
+      <h2 id="b3">B3. 港澳台居民</h2>
+      <h3>香港居民</h3>
+      <p>AlipayHK 页面写明：可用香港手机号码注册；在内地看见“支付宝／Alipay+”标志后，可展示付款码或扫描商户收款码。<sup><a href="#src-alipayhk">3</a></sup></p>
+      <p>WeChat Pay HK 页面写明：用香港手机号注册 WeChat 后，可在 “Me” → “Payments &amp; Services” 使用港币钱包，并在中国内地以港币支付。<sup><a href="#src-wechathk">4</a></sup></p>
+      <p>上海官方支付页列出，可通过 Alipay+ 在内地商户使用的境外电子钱包包括 AlipayHK。<sup><a href="#src-shanghai">5</a></sup></p>
+
+      <h3>澳门居民</h3>
+      <p>澳门通公告写明，MPay 开通中国内地跨境支付后，目前只有澳门居民才可用；看见支付宝或 Alipay+ 标志时，可切换 Alipay+ 境外付款码。<sup><a href="#src-mpay">6</a></sup> 上海官方页也把 MPay 列入可通过 Alipay+ 使用的钱包。<sup><a href="#src-shanghai">5</a></sup></p>
+
+      <h3>台湾居民</h3>
+      <p>支付宝服务中心写明，港澳台及海外用户补全身份信息时，台湾用户可提供台湾居民来往大陆通行证。<sup><a href="#src-alipay-hmt">7</a></sup> 该页同时写明，银行卡验证所用的卡需要是中国大陆发行的卡。</p>
+      <p>WeChat 帮助中心中文外卡指南写明，境外人士开通微信支付可用的证件包括台湾居民来往大陆通行证和港澳居民来往内地通行证。<sup><a href="#src-wechat-foreign-zh">8</a></sup></p>
+      <p class="unverified"><strong>未核实:</strong> 台湾本地电子钱包能否直接在内地商户付款。本次没有核对到可引用的平台或官方页面。</p>
+      <p class="unverified"><strong>未核实:</strong> “B3 支付与外国访客相同。”上面的香港、澳门钱包说明和证件列表，并没有写出这句推论。</p>
+
+      <h2 id="family">亲友代付</h2>
+      <p class="unverified"><strong>未核实:</strong> 家人代付是否符合支付宝或微信支付的现行条款。本页不建议代付。</p>
+
+      <h2 id="cash">现金备用</h2>
+      <p>北京市政府页面写明，中国所有商户须收取人民币现金，也可在银行柜台和自动取款机提取人民币。<sup><a href="#src-beijing">9</a></sup></p>
+      <p>中国支付清算协会指南写明，可在接受国际银行卡的自动取款机提取人民币现金。<sup><a href="#src-pcac">10</a></sup></p>
+      <p>请自备少量现金，作为钱包无法使用时的备用。</p>
+    </div>
+
+    <figure class="figure">
+      <img src="../images/alipay-nfc.jpg" alt="商店支付终端上的微信支付和银行卡组织标志" width="1400" height="818" loading="lazy">
+      <figcaption>商店支付终端。照片里可见支付和卡组织标志。<a href="../credits.html#alipay-nfc">来源</a></figcaption>
+    </figure>
+
+    <section class="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">本页来源</h2>
+      <ol>
+        <li id="src-wechat-domestic"><a href="https://pay.weixin.qq.com/doc/user/4021838768">微信支付用户手册：银行卡</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-wechat-wallet"><a href="https://cs.help.wechat.com/hc/zh-cn/articles/11975784480015-%E5%A6%82%E4%BD%95%E5%BC%80%E9%80%9A%E5%A4%A7%E9%99%86%E9%92%B1%E5%8C%85">WeChat 帮助中心：如何开通大陆钱包？</a>。来源核查日期：2026年12月21日。本地脚本再次抓取时该站返回 403，正文已于同日用浏览器核对。</li>
+        <li id="src-alipayhk"><a href="https://www.alipayhk.com/zh/cross-border-payment/">AlipayHK：跨境付款教學</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-wechathk"><a href="https://pay.wechat.com/h5/en/index.shtml">WeChat Pay HK</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-shanghai"><a href="https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html">上海市政府：How to use mobile payments in Shanghai</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-mpay"><a href="https://www.macaupass.com/news_detail/823">澳门通：MPay开通中国内地跨境支付，哪些用户可用</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-alipay-hmt"><a href="https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=215132">支付宝服务中心：港澳台及海外用户申请个人认证流程</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-wechat-foreign-zh"><a href="https://cs.help.wechat.com/hc/zh-cn/articles/11975770896271-%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%A4%96%E5%8D%A1%E7%BB%91%E5%AE%9A%E5%92%8C%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97">WeChat 帮助中心：微信支付外卡绑定和使用指南</a>。来源核查日期：2026年12月21日。本地脚本再次抓取时该站返回 403，正文已于同日用浏览器核对。</li>
+        <li id="src-beijing"><a href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html">北京市政府：Payment Services</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-pcac"><a href="https://us.china-embassy.gov.cn/eng/zytz/202607/P020260702100674512445.pdf">中国支付清算协会：Guide to Payment Services in China</a>。来源核查日期：2026年12月21日。</li>
+      </ol>
+    </section>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-row">
+          <a href="index.html" class="brand">回国指南</a>
+          <nav aria-label="页脚">
+            <a href="index.html">回国</a>
+            <a href="entry.html">入境证件</a>
+            <a href="payments.html" aria-current="page">支付</a>
+            <a href="apps.html">应用与火车</a>
+            <a href="online.html">通讯</a>
+            <a href="checklist.html">检查清单</a>
+            <a href="../index.html">英文指南</a>
+            <a href="../credits.html">图片来源</a>
+            <button
+              class="icon-link"
+              id="theme"
+              hidden
+              aria-label="Switch to dark mode"
+              title="Switch to dark mode"
+            >
+              <svg
+                class="icon moon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20.8 13.1A9 9 0 0 1 10.9 3.2a9 9 0 1 0 9.9 9.9Z" /></svg
+              ><svg
+                class="icon sun"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+                />
+              </svg>
+            </button>
+          </nav>
+        </div>
+        <p>
+          返回中国内地的说明。本站无广告、无跟踪。出行前请再核对官方来源。
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>通讯 | 回国指南</title>
+    <meta name="description" content="返回中国内地时的手机、境外号码和网络访问说明。不提供规避网络管理的方法。" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/newsreader.woff2" crossorigin />
+    <script src="../assets/theme.js"></script>
+    <script defer src="../assets/search.js"></script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script defer src="../assets/guide.js"></script>
+  </head>
+  <body data-page="zh-online">
+    <a class="skip" href="#main">跳到正文</a>
+    <header class="site-header" id="top">
+      <div class="wrap nav-row">
+        <a href="index.html" class="brand">回国指南</a>
+        <nav id="primary" aria-label="主导航">
+          <a href="index.html">回国</a>
+          <a href="entry.html">入境证件</a>
+          <a href="payments.html">支付</a>
+          <a href="apps.html">应用与火车</a>
+          <a href="online.html" aria-current="page">通讯</a>
+          <a href="../index.html">英文指南</a>
+          <a class="button" href="checklist.html"
+            ><svg
+              class="icon clipboard"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="8" y="2" width="8" height="4" rx="1.5" />
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              /></svg>检查清单</a
+          >
+        </nav>
+        <div class="actions">
+          <button
+            class="icon-link"
+            id="open-search"
+            hidden
+            aria-label="搜索英文指南"
+            aria-haspopup="dialog"
+            title="搜索英文指南 (/)"
+          >
+            <svg
+              class="icon find"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          </button>
+          <a class="button" href="checklist.html"
+            ><svg
+              class="icon clipboard"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="8" y="2" width="8" height="4" rx="1.5" />
+              <path
+                d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 14l2.6 2.6L16 11"
+              /></svg>检查清单</a
+          >
+          <button
+            class="icon-link"
+            id="menu"
+            hidden
+            aria-expanded="false"
+            aria-controls="primary"
+            aria-label="菜单"
+          >
+            <svg
+              class="icon menu"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 5h20M2 12h20M2 19h20" /></svg
+            ><svg
+              class="icon close"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M19 5 5 19" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog id="search-dialog" aria-labelledby="search-title">
+      <div class="section-head">
+        <h2 id="search-title">搜索英文指南</h2>
+        <button id="close-search" class="icon-link" aria-label="关闭搜索">
+          <svg
+            class="icon close"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <form role="search">
+        <div class="search-field">
+          <svg
+              class="icon find"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          <input
+            id="search"
+            type="search"
+            aria-label="搜索英文指南"
+            placeholder="可搜索签证、支付宝或 eSIM"
+            autocomplete="off"
+            enterkeyhint="search"
+            maxlength="140"
+            aria-controls="matches"
+            autofocus
+          />
+          <button type="submit" aria-label="搜索">
+            <svg
+              class="icon arrow"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+        <div class="search-results">
+          <p id="search-status" role="status"></p>
+          <ul id="matches"></ul>
+        </div>
+      </form>
+    </dialog>
+    <main class="wrap interior" id="main">
+      <article id="article">
+        <header class="article-intro">
+          <div>
+            <nav aria-label="面包屑" class="crumbs">
+              <a href="index.html">回国</a><span aria-hidden="true">/</span><span aria-current="page">通讯</span>
+            </nav>
+            <h1>通讯</h1>
+            <p>
+              回国前先想好：境外号码怎样保持能收短信，以及在境外购买的手机能否使用内地运营商的 eSIM。
+            </p>
+            <a class="stamp" href="#sources-heading"
+              ><svg
+                aria-hidden="true"
+                class="icon badge"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path
+                  d="m12 1 3 2 3.6.2 1.3 3.5 2.4 2.5-.8 3.5.2 3.5-3.1 1.8-2 3.1-3.6-.1L10 22l-2.7-2.4-3.4-1L3 15l-1.7-3.1 1.8-3 .8-3.6 3.4-1L9.7 2zM8 12l2.7 2.8L16 9.2"
+                ></path></svg><span>来源核查日期 <time datetime="2026-12-21">2026年12月21日</time></span></a
+            >
+          </div>
+          <a
+            aria-label="照片来源：北京首都国际机场三号航站楼"
+            class="cover"
+            href="../credits.html#beijing-airport-t3"
+            ><img
+              alt="北京首都国际机场三号航站楼"
+              height="934"
+              src="../images/beijing-airport-t3.jpg"
+              width="1400"
+          /></a>
+        </header>
+        <div class="columns">
+          <nav aria-label="本页目录" class="toc">
+            <h2>本页目录</h2>
+            <div>
+              <a href="#blocked">无法直接访问的服务</a>
+              <a href="#iphone">境外购买的 iPhone</a>
+              <a href="#number">境外号码</a>
+              <a href="#wifi">公共 Wi-Fi</a>
+              <a href="#vpn">关于 VPN 的说明</a>
+              <a href="#sources-heading">本页来源</a>
+            </div>
+          </nav>
+          <div class="reading">
+<div class="reading-split">
+      <div>
+        <h2 id="blocked">内地网络上通常无法直接访问的服务</h2>
+        <p>文化和旅游部 Travel China 页面写明，Google、YouTube、Facebook、Instagram 和 WhatsApp 在中国无法直接访问。<sup><a href="#src-travelchina">1</a></sup></p>
+        <p>英国外交部写明，Google、Facebook、YouTube 和 X 被长期屏蔽。<sup><a href="#src-fcdo">2</a></sup></p>
+        <p>B2 读者如需英文连通说明，请看英文 <a href="../online.html">上网页</a>。</p>
+        <p class="unverified"><strong>未核实:</strong> “B2 的通讯安排与外国访客相同。”上面的屏蔽说明针对在中国的网络访问，没有写出 B2 读者一律适用外国访客的全部连通方案。</p>
+      </div>
+      <figure>
+        <img src="../images/jinyu-hutong.jpg" alt="北京金鱼胡同街景" width="1400" height="934" loading="lazy">
+        <figcaption>北京金鱼胡同。<a href="../credits.html#jinyu-hutong">来源</a></figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <h2 id="iphone">在境外购买的 iPhone</h2>
+      <p>Apple 支持页写明：其他 iPhone 机型，包括在中国内地以外购买的机型，无法安装中国内地运营商的 eSIM 配置文件。非内地运营商的 eSIM 也不能在位于中国内地期间安装。<sup><a href="#src-apple">3</a></sup></p>
+      <p>Travel China 页面写明，在中国内地，包括 iPhone Air 在内的若干机型支持本地 eSIM 激活，其他机型需要国际 eSIM 提供商。<sup><a href="#src-travelchina">1</a></sup></p>
+
+      <h2 id="number">境外号码</h2>
+      <p>银行、邮箱和部分应用可能把验证码发到你原来的境外号码。出发前确认该号码在境外漫游或 Wi-Fi 通话条件下能否收短信。</p>
+      <p class="unverified"><strong>未核实:</strong> 某一家运营商的某一档漫游套餐，能否在中国内地保持境外号码可接通、可收短信。这取决于运营商和套餐，请直接问你的运营商。</p>
+
+      <h2 id="wifi">公共 Wi-Fi</h2>
+      <p>Travel China 写明，公共 Wi-Fi 通常需要中国 SIM 卡接收验证码，外国 SIM 卡无法收到该验证码。<sup><a href="#src-travelchina">1</a></sup></p>
+
+      <h2 id="vpn">关于 VPN 的说明</h2>
+      <div class="callout">
+        <p>这一节只说明法律背景，不是操作指南。本指南不推荐产品、设置或规避网络管理的方法。</p>
+      </div>
+      <p>国务院国际联网规定写明，计算机信息网络直接进行国际联网，必须使用国家公用电信网提供的国际出入口信道；任何单位和个人不得自行建立或者使用其他信道进行国际联网。<sup><a href="#src-cac">4</a></sup><sup><a href="#src-sanya">5</a></sup></p>
+      <p>英国外交部写明，中国网络安全法律要求包括 VPN 在内的在线产品和服务须获得中国政府许可，并提醒旅客遵守中国法律。<sup><a href="#src-fcdo">2</a></sup></p>
+      <p>Travel China 页面写明，要使用 Google、YouTube、Facebook、Instagram 和 WhatsApp 需要 VPN，并点名了若干商业应用。<sup><a href="#src-travelchina">1</a></sup> 该旅游页不能代替国务院规定。如考虑任何 VPN，请自行核对是否依法许可，并遵守中国法律。</p>
+    </div>
+
+    <section class="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">本页来源</h2>
+      <ol>
+        <li id="src-travelchina"><a href="https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU">Travel China：SIM Cards &amp; Networks</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-fcdo"><a href="https://www.gov.uk/foreign-travel-advice/china/safety-and-security">英国外交部：China travel advice, safety and security</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-apple"><a href="https://support.apple.com/en-us/123879">Apple Support: Using eSIM with your iPhone in China mainland</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-cac"><a href="https://www.cac.gov.cn/1996-02/06/c_126468621.htm">国家互联网信息办公室：国际联网管理暂行规定</a>。来源核查日期：2026年12月21日。</li>
+        <li id="src-sanya"><a href="https://gaj.sanya.gov.cn/gajsite/fggwxx/202510/523147abfc9a4bafb069285b1289e29f.shtml">三亚市公安局：同一规定的2024年修订文本</a>。来源核查日期：2026年12月21日。</li>
+      </ol>
+    </section>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-row">
+          <a href="index.html" class="brand">回国指南</a>
+          <nav aria-label="页脚">
+            <a href="index.html">回国</a>
+            <a href="entry.html">入境证件</a>
+            <a href="payments.html">支付</a>
+            <a href="apps.html">应用与火车</a>
+            <a href="online.html" aria-current="page">通讯</a>
+            <a href="checklist.html">检查清单</a>
+            <a href="../index.html">英文指南</a>
+            <a href="../credits.html">图片来源</a>
+            <button
+              class="icon-link"
+              id="theme"
+              hidden
+              aria-label="Switch to dark mode"
+              title="Switch to dark mode"
+            >
+              <svg
+                class="icon moon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20.8 13.1A9 9 0 0 1 10.9 3.2a9 9 0 1 0 9.9 9.9Z" /></svg
+              ><svg
+                class="icon sun"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+                />
+              </svg>
+            </button>
+          </nav>
+        </div>
+        <p>
+          返回中国内地的说明。本站无广告、无跟踪。出行前请再核对官方来源。
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
