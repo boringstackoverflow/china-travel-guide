@@ -20,12 +20,16 @@ REQUIRED = [
     "payments.html",
     "checklist.html",
     "credits.html",
+    "changelog.html",
     "zh/index.html",
     "zh/entry.html",
     "zh/payments.html",
     "zh/apps.html",
     "zh/online.html",
     "zh/checklist.html",
+    "cities/index.html",
+    "cities/beijing.html",
+    "cities/shanghai.html",
     "css/styles.css",
     "docs/monetization.md",
     "docs/sources.yml",
@@ -41,6 +45,24 @@ ENGLISH_FILES = [
     "payments.html",
     "checklist.html",
     "credits.html",
+    "changelog.html",
+    "cities/index.html",
+    "cities/beijing.html",
+    "cities/shanghai.html",
+]
+ENGLISH_GUIDE_PAGES = [
+    "index.html",
+    "apps.html",
+    "online.html",
+    "visas.html",
+    "payments.html",
+    "checklist.html",
+]
+NEW_ENGLISH_PAGES = [
+    "changelog.html",
+    "cities/index.html",
+    "cities/beijing.html",
+    "cities/shanghai.html",
 ]
 ZH_FILES = [
     "zh/index.html",
@@ -51,7 +73,7 @@ ZH_FILES = [
     "zh/checklist.html",
 ]
 HTML_FILES = ENGLISH_FILES + ZH_FILES
-GUIDE_PAGES = [name for name in ENGLISH_FILES if name != "credits.html"]
+GUIDE_PAGES = ENGLISH_GUIDE_PAGES + NEW_ENGLISH_PAGES
 SEED_URLS = [
     "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html",
     "https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU",
@@ -167,9 +189,11 @@ def main():
         print("GitHub Actions workflows are not allowed for this task.")
         sys.exit(1)
 
+    if not (ROOT / "changelog.html").is_file():
+        print("changelog.html is required")
+        sys.exit(1)
     for banned in [
         "changed.html",
-        "changelog.html",
         "zh/changed.html",
         "zh/changelog.html",
     ]:
@@ -232,20 +256,31 @@ def main():
                 errors.append(f"{name}: missing link to image credits")
             if not parser.images:
                 errors.append(f"{name}: expected local photographs")
-            if "What changed" in text or "changelog" in text.lower():
-                errors.append(f"{name}: public changelog text is not allowed")
         else:
             if not parser.lang:
                 errors.append(f"{name}: missing html lang")
             if name != "credits.html" and "credits.html" not in text:
                 errors.append(f"{name}: missing link to image credits")
-            if name in GUIDE_PAGES and "Checked 20 December 2026" not in text and "checked 20 December 2026" not in text:
+            if name in ENGLISH_GUIDE_PAGES and "Checked 20 December 2026" not in text and "checked 20 December 2026" not in text:
                 errors.append(f"{name}: missing checked date")
-            expected = "zh/index.html"
+            if name in NEW_ENGLISH_PAGES:
+                if "Sources checked" not in text:
+                    errors.append(f"{name}: missing Sources checked stamp")
+                if "Checked 22 December 2026" not in text and "checked 22 December 2026" not in text:
+                    errors.append(f"{name}: missing SW-20 checked date")
+                if "stamp-note" not in text:
+                    errors.append(f"{name}: missing stamp-note caveat")
+            if name.startswith("cities/"):
+                expected = "../zh/index.html"
+            else:
+                expected = "zh/index.html"
             if f'href="{expected}"' not in text and f"href='{expected}'" not in text:
                 errors.append(f"{name}: missing 回国 navigation link")
             if "回国" not in text:
                 errors.append(f"{name}: missing 回国 label")
+        changelog_href = "../changelog.html" if name.startswith(("zh/", "cities/")) else "changelog.html"
+        if f'href="{changelog_href}"' not in text and f"href='{changelog_href}'" not in text:
+            errors.append(f"{name}: missing changelog footer link")
         if "docs/monetization.md" in text:
             errors.append(f"{name}: monetization plan should not be linked from the site")
         if "docs/sources.yml" in text or "sources.yml" in text:
@@ -328,9 +363,18 @@ def main():
         if "<sup>" not in text and "未核实" not in text:
             errors.append(f"{name}: expected citations or 未核实 markers")
 
-    index_text = (ROOT / "index.html").read_text(encoding="utf-8")
-    if "What changed" in index_text or "changelog" in index_text.lower():
-        errors.append("index.html: public changelog section is not allowed")
+    changelog_text = (ROOT / "changelog.html").read_text(encoding="utf-8")
+    if "What changed" not in changelog_text:
+        errors.append("changelog.html: expected What changed heading or title")
+    for marker in (
+        "20 December 2026",
+        "21 December 2026",
+        "22 December 2026",
+        "cities/beijing.html",
+        "zh/index.html",
+    ):
+        if marker not in changelog_text:
+            errors.append(f"changelog.html: missing starting entry marker {marker}")
 
     if errors:
         print("Verification failed:")

@@ -14,6 +14,9 @@
     apps: 'Apps',
     online: 'Internet',
     checklist: 'Checklist',
+    'cities/index': 'Cities',
+    'cities/beijing': 'Beijing',
+    'cities/shanghai': 'Shanghai',
   };
 
   // Destination, result title, additional search terms. The first five are shortcuts.
@@ -115,6 +118,51 @@
     ['checklist#phone', 'Phone and app checklist', 'translation offline sim unlock'],
     ['checklist#money', 'Money checklist', 'cash bank card payment'],
     ['checklist#arrival', 'On arrival', 'airport hotel phone passport'],
+    [
+      'cities/index',
+      'Cities hub',
+      'beijing shanghai city guides places hub neighbourhoods',
+    ],
+    [
+      'cities/beijing',
+      'Beijing city guide',
+      'beijing peking 北京 capital daxing forbidden city great wall hutong metro',
+    ],
+    [
+      'cities/shanghai',
+      'Shanghai city guide',
+      'shanghai 上海 pudong bund hongqiao maglev metro nanjing road',
+    ],
+    [
+      'cities/beijing#arriving',
+      'Arriving in Beijing',
+      'capital airport daxing beijing south station airport express',
+    ],
+    [
+      'cities/shanghai#arriving',
+      'Arriving in Shanghai',
+      'pudong hongqiao maglev metro line 2 airport link one-stop',
+    ],
+    [
+      'cities/beijing#getting-around',
+      'Getting around Beijing',
+      'metro didi beijing pass tap to ride shared bikes subway',
+    ],
+    [
+      'cities/shanghai#getting-around',
+      'Getting around Shanghai',
+      'metro didi bikes tap to ride daduhui pass maglev',
+    ],
+    [
+      'cities/beijing#paying',
+      'Paying in Beijing',
+      'alipay wechat beijing pass airport payment',
+    ],
+    [
+      'cities/shanghai#paying',
+      'Paying in Shanghai',
+      'alipay wechat one-stop pudong hongqiao payment counters',
+    ],
   ];
 
   const ignore = new Set(
@@ -140,8 +188,8 @@
       .map((topic) => {
         const [path, title, aliases] = topic;
         const name = words(title);
-        const extra = words(guides[path.split('#')[0]] + ' ' + aliases);
-        let score = !path.includes('#') && guides[path].toLowerCase() === terms[0] ? 4 : 0;
+        const extra = words((guides[path.split('#')[0]] || '') + ' ' + aliases);
+        let score = !path.includes('#') && (guides[path] || '').toLowerCase() === terms[0] ? 4 : 0;
         for (const term of terms) {
           const match = (word) => word === term || word + 's' === term;
           const prefix = (word) => term.length >= 2 && !/^\d+$/.test(term) && word.startsWith(term);
@@ -165,12 +213,12 @@
     for (const [path, title] of results) {
       const [page, id] = path.split('#');
       const link = document.createElement('a');
-      const root = /(?:^|\/)zh(?:\/|$)/.test(location.pathname) ? '../' : '';
+      const root = /(?:^|\/)(?:zh|cities)(?:\/|$)/.test(location.pathname) ? '../' : '';
       link.href = root + page + '.html' + (id ? '#' + id : '');
       const label = document.createElement('span');
       label.textContent = title;
       const section = document.createElement('small');
-      section.textContent = guides[page];
+      section.textContent = guides[page] || title;
       link.append(label, section);
       const item = document.createElement('li');
       item.append(link);

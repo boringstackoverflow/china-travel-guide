@@ -7,16 +7,20 @@ sources:
   title: 'Beijing municipal government: Payment Services'
   publisher: Beijing Municipal Government
   pages:
+  - cities/beijing.html
   - index.html
   - payments.html
   - zh/payments.html
   - zh/checklist.html
-  last_checked: '2026-12-21'
+  last_checked: '2026-12-22'
   key_sentence: All merchants in China are required to accept RMB cash
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html, which prints Checked 22
+    December 2026. index.html, payments.html, zh/payments.html and zh/checklist.html
+    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+    those pages.
   content_hash: sha256:225d03a9cca61eee609716d00ce95f351731e80248512049322d36b52c2a3318
   hash_method: sha256-normalized-visible-text-v1
 - id: travelchina-sim-networks
@@ -24,16 +28,21 @@ sources:
   title: 'Travel China (Ministry of Culture and Tourism): SIM Cards & Networks'
   publisher: Ministry of Culture and Tourism, Travel China
   pages:
+  - cities/shanghai.html
+  - cities/beijing.html
   - index.html
   - apps.html
   - online.html
   - zh/online.html
-  last_checked: '2026-12-21'
+  last_checked: '2026-12-22'
   key_sentence: Google, YouTube, Facebook, Instagram, and WhatsApp are not directly accessible in China
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html and cities/shanghai.html,
+    which print Checked 22 December 2026. index.html, apps.html, online.html and zh/online.html
+    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+    those pages.
   content_hash: sha256:f6d720123231e5c85fbb9115ac7a7262480c15c5e48886ebca9105164872d0e5
   hash_method: sha256-normalized-visible-text-v1
 - id: nia-unilateral-qa
@@ -113,13 +122,18 @@ sources:
   title: 'NIA: Visa-Free Transit Policies'
   publisher: NIA
   pages:
+  - changelog.html
+  - cities/shanghai.html
+  - cities/beijing.html
   - visas.html
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-22'
   key_sentence: '240'
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html, cities/shanghai.html and
+    changelog.html, which print Checked 22 December 2026. visas.html still prints
+    Checked 20 December 2026; SW-20 did not fact-edit that page.
   content_hash: sha256:18f473593208bd2422ab9c2cb01728f60f8a64fad57d67e3a383591dd79020a0
   hash_method: sha256-normalized-visible-text-v1
   related_urls:
@@ -143,13 +157,17 @@ sources:
   title: 'NIA: Announcement on 10 new measures'
   publisher: NIA
   pages:
+  - cities/shanghai.html
+  - cities/beijing.html
   - visas.html
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-22'
   key_sentence: '240'
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html and cities/shanghai.html,
+    which print Checked 22 December 2026. visas.html still prints Checked 20 December
+    2026; SW-20 did not fact-edit that page.
   content_hash: sha256:0025dce41dcef2251f3fa210813efa60b962f647625d5ed8f0400703d89d1b80
   hash_method: sha256-normalized-visible-text-v1
 - id: nia-hainan-2026
@@ -303,16 +321,21 @@ sources:
   title: 'Shanghai government: How to use mobile payments in Shanghai'
   publisher: Shanghai Municipal Government
   pages:
+  - changelog.html
+  - cities/shanghai.html
   - payments.html
   - apps.html
   - checklist.html
   - zh/payments.html
-  last_checked: '2026-12-21'
+  last_checked: '2026-12-22'
   key_sentence: You can register with an overseas number before arriving in China
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/shanghai.html and changelog.html, which
+    print Checked 22 December 2026. payments.html, apps.html, checklist.html and zh/payments.html
+    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+    those pages.
   content_hash: sha256:3c07c1afb9d721fdf7a1ad7601bda988abe47de3f4675007e36e9e2fd585b946
   hash_method: sha256-normalized-visible-text-v1
 - id: alipayplus-mainland
@@ -565,13 +588,16 @@ sources:
   title: 'Beijing municipal government: Taxis & Ride-Hailing'
   publisher: Beijing Municipal Government
   pages:
+  - cities/beijing.html
   - apps.html
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-22'
   key_sentence: DiDi
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html, which prints Checked 22
+    December 2026. apps.html still prints Checked 20 December 2026; SW-20 did not fact-edit
+    that page.
   content_hash: sha256:969beb86f41a7efa0a505eb29e4a3093747ca690d77da9baef107a5b8609d75a
   hash_method: sha256-normalized-visible-text-v1
 - id: hunan-ride-hailing
@@ -933,3 +959,76 @@ sources:
   notes: ''
   content_hash: sha256:2b6e36776bbf728d43e9563c55113270c6e248eddf1c4b333fc9e7bf18dc7c53
   hash_method: sha256-normalized-visible-text-v1
+- id: shanghai-airport-onestop
+  url: https://english.shanghai.gov.cn/en-LatestNews/20260319/526f61df226649a58acf4b174d18f8aa.html
+  title: "Shanghai municipal government: One-stop service centers at airports"
+  publisher: Shanghai Municipal Government
+  pages:
+  - cities/shanghai.html
+  last_checked: '2026-12-22'
+  key_sentence: "Located in the international arrival halls of Pudong International Airport's T1 and T2"
+  status: ok
+  kind: official-cn
+  language: en
+  notes: "Rechecked 22 December 2026. Names Pudong T1/T2 and Hongqiao T1."
+- id: shanghai-airports-city
+  url: https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/7366238930024ac8b22e5adf82217bd8.html
+  title: "Shanghai municipal government: Traveling between Shanghai’s airports and city center"
+  publisher: Shanghai Municipal Government
+  pages:
+  - cities/shanghai.html
+  last_checked: '2026-12-22'
+  key_sentence: "Metro Line 2 is the most economical way to travel to and from the airport"
+  status: ok
+  kind: official-cn
+  language: en
+  notes: "Updated 4 June 2026 on the page. The page says the information is for reference and times may change."
+- id: shanghai-metro-how
+  url: https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/f257d5c373db4da3a8bde717b9f46b27.html
+  title: "Shanghai municipal government: How to take metro in Shanghai"
+  publisher: Shanghai Municipal Government
+  pages:
+  - cities/shanghai.html
+  last_checked: '2026-12-22'
+  key_sentence: "3 yuan (about 44 cents) for trips of up to 6 km"
+  status: ok
+  kind: official-cn
+  language: en
+  notes: "Updated 29 June 2026 on the page."
+- id: beijing-new-arrivals-transport
+  url: https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html
+  title: "Beijing municipal government: Transportation (essential tips for new arrivals)"
+  publisher: Beijing Municipal Government
+  pages:
+  - cities/beijing.html
+  - changelog.html
+  last_checked: '2026-12-22'
+  key_sentence: "Both airports have subway stations"
+  status: ok
+  kind: official-cn
+  language: en
+  notes: "Page dated 30 August 2024, still live on 22 December 2026."
+- id: beijing-capital-airport
+  url: https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html
+  title: "Beijing municipal government: Beijing Capital International Airport"
+  publisher: Beijing Municipal Government
+  pages:
+  - cities/beijing.html
+  last_checked: '2026-12-22'
+  key_sentence: "Metro Airport Line"
+  status: ok
+  kind: official-cn
+  language: en
+  notes: ''
+- id: beijing-daxing-airport
+  url: https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899220.html
+  title: "Beijing municipal government: Daxing Airport"
+  publisher: Beijing Municipal Government
+  pages:
+  - cities/beijing.html
+  last_checked: '2026-12-22'
+  key_sentence: "Daxing Airport Railway Line"
+  status: ok
+  kind: official-cn
+  language: en
+  notes: '' 
