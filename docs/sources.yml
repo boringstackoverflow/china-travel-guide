@@ -12,12 +12,15 @@ sources:
   - payments.html
   - zh/payments.html
   - zh/checklist.html
-  last_checked: '2026-12-21'
+  last_checked: '2026-12-22'
   key_sentence: All merchants in China are required to accept RMB cash
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html, which prints Checked 22
+    December 2026. index.html, payments.html, zh/payments.html and zh/checklist.html
+    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+    those pages.
   content_hash: sha256:225d03a9cca61eee609716d00ce95f351731e80248512049322d36b52c2a3318
   hash_method: sha256-normalized-visible-text-v1
 - id: travelchina-sim-networks
@@ -31,12 +34,15 @@ sources:
   - apps.html
   - online.html
   - zh/online.html
-  last_checked: '2026-12-21'
+  last_checked: '2026-12-22'
   key_sentence: Google, YouTube, Facebook, Instagram, and WhatsApp are not directly accessible in China
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html and cities/shanghai.html,
+    which print Checked 22 December 2026. index.html, apps.html, online.html and zh/online.html
+    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+    those pages.
   content_hash: sha256:f6d720123231e5c85fbb9115ac7a7262480c15c5e48886ebca9105164872d0e5
   hash_method: sha256-normalized-visible-text-v1
 - id: nia-unilateral-qa
@@ -120,12 +126,14 @@ sources:
   - cities/shanghai.html
   - cities/beijing.html
   - visas.html
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-22'
   key_sentence: '240'
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html, cities/shanghai.html and
+    changelog.html, which print Checked 22 December 2026. visas.html still prints
+    Checked 20 December 2026; SW-20 did not fact-edit that page.
   content_hash: sha256:18f473593208bd2422ab9c2cb01728f60f8a64fad57d67e3a383591dd79020a0
   hash_method: sha256-normalized-visible-text-v1
   related_urls:
@@ -152,12 +160,14 @@ sources:
   - cities/shanghai.html
   - cities/beijing.html
   - visas.html
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-22'
   key_sentence: '240'
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html and cities/shanghai.html,
+    which print Checked 22 December 2026. visas.html still prints Checked 20 December
+    2026; SW-20 did not fact-edit that page.
   content_hash: sha256:0025dce41dcef2251f3fa210813efa60b962f647625d5ed8f0400703d89d1b80
   hash_method: sha256-normalized-visible-text-v1
 - id: nia-hainan-2026
@@ -317,12 +327,15 @@ sources:
   - apps.html
   - checklist.html
   - zh/payments.html
-  last_checked: '2026-12-21'
+  last_checked: '2026-12-22'
   key_sentence: You can register with an overseas number before arriving in China
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/shanghai.html and changelog.html, which
+    print Checked 22 December 2026. payments.html, apps.html, checklist.html and zh/payments.html
+    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+    those pages.
   content_hash: sha256:3c07c1afb9d721fdf7a1ad7601bda988abe47de3f4675007e36e9e2fd585b946
   hash_method: sha256-normalized-visible-text-v1
 - id: alipayplus-mainland
@@ -577,12 +590,14 @@ sources:
   pages:
   - cities/beijing.html
   - apps.html
-  last_checked: '2026-12-20'
+  last_checked: '2026-12-22'
   key_sentence: DiDi
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 22 December 2026 for cities/beijing.html, which prints Checked 22
+    December 2026. apps.html still prints Checked 20 December 2026; SW-20 did not fact-edit
+    that page.
   content_hash: sha256:969beb86f41a7efa0a505eb29e4a3093747ca690d77da9baef107a5b8609d75a
   hash_method: sha256-normalized-visible-text-v1
 - id: hunan-ride-hailing
