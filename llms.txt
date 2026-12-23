@@ -26,3 +26,19 @@
 
 - [Trip checklist](https://boringstackoverflow.github.io/china-travel-guide/checklist.html)
 - [Common questions and guide index](https://boringstackoverflow.github.io/china-travel-guide/)
+- [What changed](https://boringstackoverflow.github.io/china-travel-guide/changelog.html)
+
+## Cities
+
+- [Cities hub](https://boringstackoverflow.github.io/china-travel-guide/cities/index.html)
+- [Beijing 北京](https://boringstackoverflow.github.io/china-travel-guide/cities/beijing.html)
+- [Shanghai 上海](https://boringstackoverflow.github.io/china-travel-guide/cities/shanghai.html)
+
+## 回国
+
+- [回国指南](https://boringstackoverflow.github.io/china-travel-guide/zh/index.html)
+- [入境证件](https://boringstackoverflow.github.io/china-travel-guide/zh/entry.html)
+- [支付](https://boringstackoverflow.github.io/china-travel-guide/zh/payments.html)
+- [应用与火车](https://boringstackoverflow.github.io/china-travel-guide/zh/apps.html)
+- [通讯](https://boringstackoverflow.github.io/china-travel-guide/zh/online.html)
+- [回国前检查清单](https://boringstackoverflow.github.io/china-travel-guide/zh/checklist.html)
