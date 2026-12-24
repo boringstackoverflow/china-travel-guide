@@ -30,6 +30,8 @@ REQUIRED = [
     "cities/index.html",
     "cities/beijing.html",
     "cities/shanghai.html",
+    "cities/guangzhou.html",
+    "cities/shenzhen.html",
     "css/styles.css",
     "docs/monetization.md",
     "docs/sources.yml",
@@ -49,6 +51,8 @@ ENGLISH_FILES = [
     "cities/index.html",
     "cities/beijing.html",
     "cities/shanghai.html",
+    "cities/guangzhou.html",
+    "cities/shenzhen.html",
 ]
 ENGLISH_GUIDE_PAGES = [
     "index.html",
@@ -58,11 +62,15 @@ ENGLISH_GUIDE_PAGES = [
     "payments.html",
     "checklist.html",
 ]
-NEW_ENGLISH_PAGES = [
-    "changelog.html",
-    "cities/index.html",
+SW20_ENGLISH_PAGES = [
     "cities/beijing.html",
     "cities/shanghai.html",
+]
+SW30_ENGLISH_PAGES = [
+    "changelog.html",
+    "cities/index.html",
+    "cities/guangzhou.html",
+    "cities/shenzhen.html",
 ]
 ZH_FILES = [
     "zh/index.html",
@@ -73,7 +81,7 @@ ZH_FILES = [
     "zh/checklist.html",
 ]
 HTML_FILES = ENGLISH_FILES + ZH_FILES
-GUIDE_PAGES = ENGLISH_GUIDE_PAGES + NEW_ENGLISH_PAGES
+GUIDE_PAGES = ENGLISH_GUIDE_PAGES + SW20_ENGLISH_PAGES + SW30_ENGLISH_PAGES
 SEED_URLS = [
     "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html",
     "https://www.travelchina.org.cn/en/article/npJ3PCd4UDdU",
@@ -263,11 +271,18 @@ def main():
                 errors.append(f"{name}: missing link to image credits")
             if name in ENGLISH_GUIDE_PAGES and "Checked 20 December 2026" not in text and "checked 20 December 2026" not in text:
                 errors.append(f"{name}: missing checked date")
-            if name in NEW_ENGLISH_PAGES:
+            if name in SW20_ENGLISH_PAGES:
                 if "Sources checked" not in text:
                     errors.append(f"{name}: missing Sources checked stamp")
                 if "Checked 22 December 2026" not in text and "checked 22 December 2026" not in text:
                     errors.append(f"{name}: missing SW-20 checked date")
+                if "stamp-note" not in text:
+                    errors.append(f"{name}: missing stamp-note caveat")
+            if name in SW30_ENGLISH_PAGES:
+                if "Sources checked" not in text:
+                    errors.append(f"{name}: missing Sources checked stamp")
+                if "Checked 24 December 2026" not in text and "checked 24 December 2026" not in text:
+                    errors.append(f"{name}: missing SW-30 checked date")
                 if "stamp-note" not in text:
                     errors.append(f"{name}: missing stamp-note caveat")
             if name.startswith("cities/"):
@@ -370,7 +385,10 @@ def main():
         "20 December 2026",
         "21 December 2026",
         "22 December 2026",
+        "24 December 2026",
         "cities/beijing.html",
+        "cities/guangzhou.html",
+        "cities/shenzhen.html",
         "zh/index.html",
     ):
         if marker not in changelog_text:

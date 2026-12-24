@@ -33,6 +33,8 @@
 - [Cities hub](https://boringstackoverflow.github.io/china-travel-guide/cities/index.html)
 - [Beijing 北京](https://boringstackoverflow.github.io/china-travel-guide/cities/beijing.html)
 - [Shanghai 上海](https://boringstackoverflow.github.io/china-travel-guide/cities/shanghai.html)
+- [Guangzhou 广州](https://boringstackoverflow.github.io/china-travel-guide/cities/guangzhou.html)
+- [Shenzhen 深圳](https://boringstackoverflow.github.io/china-travel-guide/cities/shenzhen.html)
 
 ## 回国
 

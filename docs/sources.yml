@@ -30,18 +30,21 @@ sources:
   pages:
   - cities/shanghai.html
   - cities/beijing.html
+  - cities/guangzhou.html
+  - cities/shenzhen.html
   - index.html
   - apps.html
   - online.html
   - zh/online.html
-  last_checked: '2026-12-22'
+  last_checked: '2026-12-24'
   key_sentence: Google, YouTube, Facebook, Instagram, and WhatsApp are not directly accessible in China
   status: ok
   kind: official-cn
   language: en
-  notes: Rechecked 22 December 2026 for cities/beijing.html and cities/shanghai.html,
-    which print Checked 22 December 2026. index.html, apps.html, online.html and zh/online.html
-    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
+  notes: Rechecked 24 December 2026 for cities/guangzhou.html and cities/shenzhen.html,
+    which print Checked 24 December 2026. cities/beijing.html and cities/shanghai.html
+    still print Checked 22 December 2026. index.html, apps.html, online.html and zh/online.html
+    still print 20 or 21 December 2026 on their own source lists; SW-30 did not fact-edit
     those pages.
   content_hash: sha256:f6d720123231e5c85fbb9115ac7a7262480c15c5e48886ebca9105164872d0e5
   hash_method: sha256-normalized-visible-text-v1
@@ -125,15 +128,18 @@ sources:
   - changelog.html
   - cities/shanghai.html
   - cities/beijing.html
+  - cities/guangzhou.html
+  - cities/shenzhen.html
   - visas.html
-  last_checked: '2026-12-22'
+  last_checked: '2026-12-24'
   key_sentence: '240'
   status: ok
   kind: official-cn
   language: en
-  notes: Rechecked 22 December 2026 for cities/beijing.html, cities/shanghai.html and
-    changelog.html, which print Checked 22 December 2026. visas.html still prints
-    Checked 20 December 2026; SW-20 did not fact-edit that page.
+  notes: Rechecked 24 December 2026 for changelog.html, cities/guangzhou.html and
+    cities/shenzhen.html, which print Checked 24 December 2026. cities/beijing.html
+    and cities/shanghai.html still print Checked 22 December 2026. visas.html still
+    prints Checked 20 December 2026; SW-30 did not fact-edit that page.
   content_hash: sha256:18f473593208bd2422ab9c2cb01728f60f8a64fad57d67e3a383591dd79020a0
   hash_method: sha256-normalized-visible-text-v1
   related_urls:
@@ -159,15 +165,18 @@ sources:
   pages:
   - cities/shanghai.html
   - cities/beijing.html
+  - cities/guangzhou.html
+  - cities/shenzhen.html
   - visas.html
-  last_checked: '2026-12-22'
+  last_checked: '2026-12-24'
   key_sentence: '240'
   status: ok
   kind: official-cn
   language: en
-  notes: Rechecked 22 December 2026 for cities/beijing.html and cities/shanghai.html,
-    which print Checked 22 December 2026. visas.html still prints Checked 20 December
-    2026; SW-20 did not fact-edit that page.
+  notes: Rechecked 24 December 2026 for cities/guangzhou.html and cities/shenzhen.html,
+    which print Checked 24 December 2026. cities/beijing.html and cities/shanghai.html
+    still print Checked 22 December 2026. visas.html still prints Checked 20 December
+    2026; SW-30 did not fact-edit that page.
   content_hash: sha256:0025dce41dcef2251f3fa210813efa60b962f647625d5ed8f0400703d89d1b80
   hash_method: sha256-normalized-visible-text-v1
 - id: nia-hainan-2026
@@ -327,15 +336,15 @@ sources:
   - apps.html
   - checklist.html
   - zh/payments.html
-  last_checked: '2026-12-22'
+  last_checked: '2026-12-24'
   key_sentence: You can register with an overseas number before arriving in China
   status: ok
   kind: official-cn
   language: en
-  notes: Rechecked 22 December 2026 for cities/shanghai.html and changelog.html, which
-    print Checked 22 December 2026. payments.html, apps.html, checklist.html and zh/payments.html
-    still print 20 or 21 December 2026 on their own source lists; SW-20 did not fact-edit
-    those pages.
+  notes: Rechecked 24 December 2026 for changelog.html, which prints Checked 24 December
+    2026. cities/shanghai.html still prints Checked 22 December 2026. payments.html,
+    apps.html, checklist.html and zh/payments.html still print 20 or 21 December 2026
+    on their own source lists; SW-30 did not fact-edit those pages.
   content_hash: sha256:3c07c1afb9d721fdf7a1ad7601bda988abe47de3f4675007e36e9e2fd585b946
   hash_method: sha256-normalized-visible-text-v1
 - id: alipayplus-mainland
@@ -618,12 +627,16 @@ sources:
   publisher: China Railway 12306
   pages:
   - apps.html
-  last_checked: '2026-12-20'
+  - cities/guangzhou.html
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
   key_sentence: '12306'
   status: ok
   kind: official-cn
   language: en
-  notes: ''
+  notes: Rechecked 24 December 2026 for cities/guangzhou.html and cities/shenzhen.html,
+    which print Checked 24 December 2026. apps.html still prints Checked 20 December
+    2026; SW-30 did not fact-edit that page.
   content_hash: sha256:086bd5cabee31baf6690e02c474104fe06ddffc62c6fdf4d33642e2e25c0308f
   hash_method: sha256-normalized-visible-text-v1
 - id: railway-12306-en-register
@@ -1002,12 +1015,14 @@ sources:
   pages:
   - cities/beijing.html
   - changelog.html
-  last_checked: '2026-12-22'
+  last_checked: '2026-12-24'
   key_sentence: "Both airports have subway stations"
   status: ok
   kind: official-cn
   language: en
-  notes: "Page dated 30 August 2024, still live on 22 December 2026."
+  notes: Rechecked 24 December 2026 for changelog.html, which prints Checked 24 December
+    2026. cities/beijing.html still prints Checked 22 December 2026; SW-30 did not
+    fact-edit that page. Page dated 30 August 2024, still live on 24 December 2026.
 - id: beijing-capital-airport
   url: https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html
   title: "Beijing municipal government: Beijing Capital International Airport"
@@ -1032,3 +1047,271 @@ sources:
   kind: official-cn
   language: en
   notes: '' 
+
+- id: gz-baiyun-t3
+  url: https://www.eguangzhou.gov.cn/gzservice/content/post_39620.html
+  title: 'Guangzhou Foreign Affairs Office: Baiyun Airport Terminal 3 transport'
+  publisher: Guangzhou Foreign Affairs Office
+  pages:
+  - cities/guangzhou.html
+  - changelog.html
+  last_checked: '2026-12-24'
+  key_sentence: Terminal 3 (T3) officially opens on October 30, 2025
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026. Page updated 31 October 2025.
+  content_hash: sha256:ce27e8c0de20ef3ddd4a82d0d21a7165845cafaaaae428bbcf5215e481a470ea
+  hash_method: sha256-normalized-visible-text-v1
+- id: gz-baiyun-t2-centre
+  url: https://www.eguangzhou.gov.cn/gzservice/content/post_38909.html
+  title: 'Guangzhou Foreign Affairs Office: Baiyun Airport Terminal 2 service centre'
+  publisher: Guangzhou Foreign Affairs Office
+  pages:
+  - cities/guangzhou.html
+  last_checked: '2026-12-24'
+  key_sentence: located at Terminal 2's international arrivals hall
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026. Page updated 30 August 2025.
+  content_hash: sha256:4af6152e6d8820e1d0a87016e47db3d73ad5a5c12ae628671bc1f1b771e0c0ad
+  hash_method: sha256-normalized-visible-text-v1
+- id: gz-baiyun-t2-t3-hubs
+  url: https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10762760.html
+  title: 'Guangzhou municipal government: Baiyun Airport services for international buyers'
+  publisher: Guangzhou Municipal Government
+  pages:
+  - cities/guangzhou.html
+  last_checked: '2026-12-24'
+  key_sentence: International arrival areas of Terminals 2 and 3
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to gz.gov.cn
+    failed on this check. Page dated 9 April 2026.
+- id: gz-south-metro
+  url: https://www.gz.gov.cn/guangzhouinternational/home/citynews/content/post_9456742.html
+  title: 'Guangzhou municipal government: Guangzhou South metro transfer'
+  publisher: Guangzhou Municipal Government
+  pages:
+  - cities/guangzhou.html
+  last_checked: '2026-12-24'
+  key_sentence: Guangzhou Metro Line 2, Line 7, and Line 22
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026. Page updated 23 January 2024.
+  content_hash: sha256:d163b60b727c2ff6cab040a322ee07a15aa38fe673c4b988e9581dcdcc23036b
+  hash_method: sha256-normalized-visible-text-v1
+- id: gz-metro-tap
+  url: https://www.eguangzhou.gov.cn/gzservice/content/post_39343.html
+  title: 'Guangzhou Foreign Affairs Office: Guangzhou Metro tap-to-ride'
+  publisher: Guangzhou Foreign Affairs Office
+  pages:
+  - cities/guangzhou.html
+  last_checked: '2026-12-24'
+  key_sentence: overseas-issued Mastercard, American Express, Visa, and JCB cards
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026. Page updated 13 October 2025.
+  content_hash: sha256:f2784d2f02f9993db7fc0d18e2ba91816cd3b16be97769e7df4e18e69442417a
+  hash_method: sha256-normalized-visible-text-v1
+- id: sz-baoan-airport
+  url: https://www.sz.gov.cn/en_szgov/life/transport/flight/content/post_11898539.html
+  title: 'Shenzhen Government Online: Shenzhen Bao’an International Airport'
+  publisher: Shenzhen Municipal Government
+  pages:
+  - cities/shenzhen.html
+  - changelog.html
+  last_checked: '2026-12-24'
+  key_sentence: The entrance to Metro Line 11 is located in the GTC concourse
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to sz.gov.cn
+    failed on this check. Page updated 19 December 2024.
+- id: sz-train-stations
+  url: https://www.sz.gov.cn/en_szgov/life/transport/trains/content/post_11538776.html
+  title: 'Shenzhen Government Online: Train stations'
+  publisher: Shenzhen Municipal Government
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: the first stop on the Chinese mainland section of the Guangzhou-Shenzhen-Hong Kong Express Rail Link
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to sz.gov.cn
+    failed on this check. Page updated 19 December 2024.
+- id: sz-metro
+  url: https://www.sz.gov.cn/en_szgov/life/transport/metro/content/post_12870342.html
+  title: 'Shenzhen Government Online: Shenzhen Metro and MTR'
+  publisher: Shenzhen Municipal Government
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: Obtaining a Shenzhen Tong card is free but passengers need to pay a 20-yuan deposit
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to sz.gov.cn
+    failed on this check. Page updated 30 June 2026.
+- id: sz-metro-tap-trial
+  url: https://www.sz.gov.cn/en_szgov/news/latest/content/post_12871620.html
+  title: 'Shenzhen Government Online: Shenzhen Metro to accept international bank cards'
+  publisher: Shenzhen Municipal Government
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: trial Tap-to-Ride service for international bank cards
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to sz.gov.cn
+    failed on this check. Page updated 1 July 2026. Later official acceptance wording
+    is on the 11 September 2026 Qianhai page.
+- id: sz-metro-tap-all-gates
+  url: https://qh.sz.gov.cn/en/news/content/post_12990336.html
+  title: 'Qianhai Authority: Metro now accepts overseas bank cards at all gates'
+  publisher: Qianhai Authority
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: all fare gates at every station across the Shenzhen Metro network officially accept tap-and-go payments from overseas bank cards
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to qh.sz.gov.cn
+    failed on this check. Page dated 11 September 2026.
+- id: mtr-hsr-12306
+  url: https://www.highspeed.mtr.com.hk/en/latest-news/ticketing-via-12306.html
+  title: 'MTR High Speed Rail: 12306 online ticketing'
+  publisher: MTR Corporation
+  pages:
+  - cities/guangzhou.html
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: '"hkw" or "xg"'
+  status: ok
+  kind: official-hk
+  language: en
+  notes: Rechecked 24 December 2026. Example loyalty-point fares on this page are not used as a current ticket-price table.
+  content_hash: sha256:868023c1876819149b13c4276e341a3460fa688d1298cf4cd69362403c61178e
+  hash_method: sha256-normalized-visible-text-v1
+- id: mtr-east-rail-boundary
+  url: https://www.mtr.com.hk/en/customer/services/to_from_lw_lmc.html
+  title: 'MTR: East Rail Line services to Lo Wu and Lok Ma Chau'
+  publisher: MTR Corporation
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: The two stations are directly connected to Luohu and Futian control points respectively
+  status: ok
+  kind: official-hk
+  language: en
+  notes: Rechecked 24 December 2026. Lo Wu hours on this page disagree with other official pages; city copy marks those hours Unverified.
+  content_hash: sha256:79df6d307716bbdb86e1c80aa6ccfd37166e2251ca3e11ecd576c63a3ed1ce07
+  hash_method: sha256-normalized-visible-text-v1
+- id: sz-checkpoints
+  url: https://www.szgm.gov.cn/english/services/checkpoints/
+  title: 'Shenzhen Office of Port of Entry and Exit: Checkpoints'
+  publisher: Shenzhen Office of Port of Entry and Exit
+  pages:
+  - cities/shenzhen.html
+  - changelog.html
+  last_checked: '2026-12-24'
+  key_sentence: Two Inspections at One Place
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to szgm.gov.cn
+    failed on this check. Page updated 10 April 2026. Huanggang layout on this page
+    is not used as the current rebuilt-port description.
+- id: sz-hk-land-ports-notice
+  url: https://www.sz.gov.cn/en_szgov/news/notices/content/post_12593648.html
+  title: 'Shenzhen Government Online: Shenzhen-Hong Kong travel guide, six land ports'
+  publisher: Shenzhen Municipal Government
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: 'Operating hours: 6:30 a.m.–11:59 p.m.'
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to sz.gov.cn
+    failed on this check. Page updated 9 January 2026. Luohu and Shenzhen Bay hours
+    on this notice disagree with the port-office page.
+- id: hk-huanggang-opening-notice
+  url: https://www.info.gov.hk/gia/general/202610/09/P2026100900281.htm
+  title: 'Hong Kong Government: Notice on the official opening of Huanggang Port'
+  publisher: Hong Kong Government
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: providing 24-hour clearance services for passengers and passenger vehicles
+  status: ok
+  kind: official-hk
+  language: en
+  notes: Rechecked 24 December 2026. Notice dated 9 October 2026; opening 6:30am 12 October 2026.
+  content_hash: sha256:866ddaec36452bf9bf1725109ad781a51b48c0c8376cc621b526d8df9c4cfdd7
+  hash_method: sha256-normalized-visible-text-v1
+- id: sz-huanggang-opening
+  url: https://www.sz.gov.cn/en_szgov/news/latest/content/post_13015553.html
+  title: 'Shenzhen Government Online: New Huanggang Port'
+  publisher: Shenzhen Municipal Government
+  pages:
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: providing round-the-clock clearance services for passengers and passenger vehicles
+  status: ok
+  kind: official-cn
+  language: en
+  notes: Rechecked 24 December 2026 via a readable fetch. Local Python TLS to sz.gov.cn
+    failed on this check. Page updated 12 October 2026.
+- id: immd-visit-requirements
+  url: https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html
+  title: 'Hong Kong Immigration Department: Visit visa / entry permit requirements'
+  publisher: Hong Kong Immigration Department
+  pages:
+  - cities/guangzhou.html
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: Visit Visa / Entry Permit Requirements for the Hong Kong Special Administrative Region
+  status: ok
+  kind: official-hk
+  language: en
+  notes: Rechecked 24 December 2026.
+  content_hash: sha256:daf91175c66c4b8349fee571663320656d3d86835cc5fb3b0d87dced27e797f5
+  hash_method: sha256-normalized-visible-text-v1
+- id: immd-mainland-arrangements
+  url: https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html
+  title: 'Hong Kong Immigration Department: Entry arrangements for Mainland residents'
+  publisher: Hong Kong Immigration Department
+  pages:
+  - cities/guangzhou.html
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: Exit-entry Permit for Travelling to and from Hong Kong and Macao
+  status: ok
+  kind: official-hk
+  language: en
+  notes: Rechecked 24 December 2026.
+  content_hash: sha256:9c4d5304c4d7c2e19f5839ccf8675d07748a24d865c23acc0a6439da194c8819
+  hash_method: sha256-normalized-visible-text-v1
+- id: hzmb-cross-boundary
+  url: https://www.hzmb.gov.hk/en/cross-boundary.html
+  title: 'Hong Kong–Zhuhai–Macao Bridge: Cross-boundary public transport services'
+  publisher: Hong Kong Government
+  pages:
+  - cities/guangzhou.html
+  - cities/shenzhen.html
+  last_checked: '2026-12-24'
+  key_sentence: Hong Kong/Zhuhai route and Hong Kong/Macao route
+  status: ok
+  kind: official-hk
+  language: en
+  notes: Rechecked 24 December 2026. Used only as a brief where-applicable pointer.
+  content_hash: sha256:cae1c177873061594ba82f295ad4d07b874e12f54bd83bf19f2dd1691d26c22c
+  hash_method: sha256-normalized-visible-text-v1
