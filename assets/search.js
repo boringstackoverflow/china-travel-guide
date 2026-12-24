@@ -17,6 +17,8 @@
     'cities/index': 'Cities',
     'cities/beijing': 'Beijing',
     'cities/shanghai': 'Shanghai',
+    'cities/guangzhou': 'Guangzhou',
+    'cities/shenzhen': 'Shenzhen',
   };
 
   // Destination, result title, additional search terms. The first five are shortcuts.
@@ -121,7 +123,7 @@
     [
       'cities/index',
       'Cities hub',
-      'beijing shanghai city guides places hub neighbourhoods',
+      'beijing shanghai guangzhou shenzhen city guides places hub neighbourhoods',
     ],
     [
       'cities/beijing',
@@ -162,6 +164,56 @@
       'cities/shanghai#paying',
       'Paying in Shanghai',
       'alipay wechat one-stop pudong hongqiao payment counters',
+    ],
+    [
+      'cities/guangzhou',
+      'Guangzhou city guide',
+      'guangzhou canton 广州 baiyun pazhou shamian metro dim sum',
+    ],
+    [
+      'cities/shenzhen',
+      'Shenzhen city guide',
+      'shenzhen 深圳 baoan futian luohu metro hong kong checkpoint',
+    ],
+    [
+      'cities/guangzhou#arriving',
+      'Arriving in Guangzhou',
+      'baiyun airport terminal 3 guangzhou south metro line 3',
+    ],
+    [
+      'cities/shenzhen#arriving',
+      'Arriving in Shenzhen',
+      'baoan airport shenzhen north futian railway metro line 11',
+    ],
+    [
+      'cities/guangzhou#getting-around',
+      'Getting around Guangzhou',
+      'metro tap to ride didi bikes subway',
+    ],
+    [
+      'cities/shenzhen#getting-around',
+      'Getting around Shenzhen',
+      'metro shenzhen tong tap to ride didi bikes subway',
+    ],
+    [
+      'cities/guangzhou#paying',
+      'Paying in Guangzhou',
+      'alipay wechat airport payment metro tap',
+    ],
+    [
+      'cities/shenzhen#paying',
+      'Paying in Shenzhen',
+      'alipay wechat shenzhen tong metro tap',
+    ],
+    [
+      'cities/guangzhou#entry',
+      'Guangzhou entry and Hong Kong crossing',
+      '240 hour transit pazhou west kowloon hong kong',
+    ],
+    [
+      'cities/shenzhen#entry',
+      'Shenzhen entry and Hong Kong checkpoints',
+      'luohu futian shenzhen bay huanggang hong kong west kowloon',
     ],
   ];
 

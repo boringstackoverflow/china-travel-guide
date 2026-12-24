@@ -29,6 +29,8 @@ PAGES = (
     "cities/index.html",
     "cities/beijing.html",
     "cities/shanghai.html",
+    "cities/guangzhou.html",
+    "cities/shenzhen.html",
 )
 CANONICAL = {name: urljoin(SITE, "" if name == "index.html" else name) for name in PAGES}
 ENGLISH_GUIDE_PAGES = {
@@ -39,11 +41,15 @@ ENGLISH_GUIDE_PAGES = {
     "payments.html",
     "checklist.html",
 }
-NEW_ENGLISH_PAGES = {
-    "changelog.html",
-    "cities/index.html",
+SW20_ENGLISH_PAGES = {
     "cities/beijing.html",
     "cities/shanghai.html",
+}
+SW30_ENGLISH_PAGES = {
+    "changelog.html",
+    "cities/index.html",
+    "cities/guangzhou.html",
+    "cities/shenzhen.html",
 }
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
@@ -220,11 +226,18 @@ def main():
         if name in ENGLISH_GUIDE_PAGES:
             if "checked 20 december 2026" not in page.text.lower():
                 errors.append(f"{name}: missing checked date")
-        elif name in NEW_ENGLISH_PAGES:
+        elif name in SW20_ENGLISH_PAGES:
             if "sources checked" not in page.text.lower():
                 errors.append(f"{name}: missing Sources checked stamp")
             if "checked 22 december 2026" not in page.text.lower():
                 errors.append(f"{name}: missing SW-20 checked date")
+            if "stamp-note" not in page.text:
+                errors.append(f"{name}: missing stamp-note caveat")
+        elif name in SW30_ENGLISH_PAGES:
+            if "sources checked" not in page.text.lower():
+                errors.append(f"{name}: missing Sources checked stamp")
+            if "checked 24 december 2026" not in page.text.lower():
+                errors.append(f"{name}: missing SW-30 checked date")
             if "stamp-note" not in page.text:
                 errors.append(f"{name}: missing stamp-note caveat")
         elif name.startswith("zh/"):
@@ -272,7 +285,7 @@ def main():
     unquoted_guides = dict(re.findall(r"(?m)^\s*([a-z]+):\s*'([^']+)'", search))
     guides = {**unquoted_guides, **quoted_guides}
     city_slugs = {slug for slug, _fragment in topics if slug.startswith("cities/")}
-    for needed in ("cities/index", "cities/beijing", "cities/shanghai"):
+    for needed in ("cities/index", "cities/beijing", "cities/shanghai", "cities/guangzhou", "cities/shenzhen"):
         if needed not in city_slugs:
             errors.append(f"assets/search.js: missing city destination {needed}")
         if needed not in guides:
@@ -287,6 +300,8 @@ def main():
         check_link("assets/search.js", SITE + slug + ".html" + fragment, pages, errors)
         # Resolve the same destination from a cities/ page (prefix ../).
         check_link("cities/beijing.html", "../" + slug + ".html" + fragment, pages, errors)
+        check_link("cities/guangzhou.html", "../" + slug + ".html" + fragment, pages, errors)
+        check_link("cities/shenzhen.html", "../" + slug + ".html" + fragment, pages, errors)
     index = (ROOT / "llms.txt").read_text(encoding="utf-8")
     for link in re.findall(r"\]\(([^)]+)\)", index):
         if not link.startswith(SITE):
